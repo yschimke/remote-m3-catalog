@@ -113,8 +113,8 @@ composePreviewContracts = "3.47.0"
 # The release BOM advances even when the plugin is unchanged. Never share these refs:
 # BOM 2.67.0 names compose-preview-plugin 2.66.0; a marker at 2.67.0 does not exist.
 composeAiTools = "2.107.0"
-composePreviewPlugin = "2.104.0"
-composePreviewCore = "2.104.0"
+composePreviewPlugin = "2.107.0"
+composePreviewCore = "2.105.0"
 composePreviewDaemon = "3.29.1"
 # compose-preview-daemon's release guard publishes each module only when it changed, so ITS OWN
 # artifacts move on independent lines too: 3.9.x shipped `data-remotecompose-connector` (and the
