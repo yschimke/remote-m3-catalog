@@ -44,7 +44,7 @@ jobs:
           key: guidelines-remote-widgets-pr-check-restore-only
           restore-keys: |
             guidelines-remote-widgets-
-      - uses: yschimke/compose-ai-tools/.github/actions/apply@e48b025f54203f9d9f7de57661d60d8223c21151 # v2.107.2
+      - uses: yschimke/compose-ai-tools/.github/actions/apply@3c71bd1fd8be3c94a4d9c0ac2c5cd2dd63b83af2 # v2.108.1
         with:
           phase: publish
           pr-number: ${{ steps.pr.outputs.number }}
