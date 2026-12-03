@@ -71,20 +71,6 @@ android {
   testOptions {
     unitTests {
       isIncludeAndroidResources = true
-
-      // WHICH LANE THE FIXTURES ARE READING. `RemoteRenderTest.knownDuplicate` and
-      // `StickerBakeCoverageTest.knownBlank` record what the LIBRARY collapses or refuses to draw,
-      // and both assert in the other direction too — an entry that no longer holds is a failure,
-      // because a gap closing in silence is the thing they exist to prevent. That is exactly
-      // right, and it means the lists are lane-dependent the moment a lane changes the library.
-      // Handing the tests the lane lets one list say "on the released alphas" and another "on the
-      // snapshot", instead of one list that is wrong on whichever lane is not running.
-      all {
-        it.systemProperty(
-          "wearm3.remoteLane",
-          if (remoteSnapshotBuild != null) "snapshot" else "released",
-        )
-      }
     }
   }
 }

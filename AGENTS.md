@@ -548,8 +548,8 @@ Wrapping changes none of the verification rules below; run the same tasks throug
   as an opt-in probe: `settings.gradle.kts` adds the repository behind a `content` filter admitting
   the Remote groups and nothing else, and `remote-catalog/build.gradle.kts` applies the
   `1.0.0-SNAPSHOT` substitution to that module's own configurations. The tests recording library
-  behaviour (`knownDuplicate`, `knownBlank`) branch on `wearm3.remoteLane` so a probe run can carry
-  its own expectations.
+  behaviour (`knownDuplicate`, `knownBlank`) describe the released alphas only; a probe that moves
+  them is a finding, not a failure to quiet.
 - **Never regenerate a committed record after a probe run.** `design-map.json`, `kit-cells.json` and
   `docs/KIT_COVERAGE.md` are projected from `build/compose-previews/previews.json`; re-run a plain
   `./gradlew :remote-catalog:composePreviewDiscover` first.
