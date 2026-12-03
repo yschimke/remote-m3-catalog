@@ -11,5 +11,7 @@
   "quarantined": [
     "RemoteTimeTextSample.kt"
   ],
-  "patches": []
+  "patches": [
+    "0001-remote-box-scope-alpha25.patch"
+  ]
 }

@@ -1,0 +1,20 @@
+# compose-remote 1.0.0-alpha25 changed RemoteBox's content lambda receiver from `() -> Unit` to
+# `RemoteBoxScope.() -> Unit`. Wrap the passed `content` lambda in a trailing lambda until the
+# vendored samples are re-imported from a commit aligned with alpha25.
+diff --git a/androidx/wear/compose/remote/material3/previews/utils/RemoteComponentPreviewWrapper.kt b/androidx/wear/compose/remote/material3/previews/utils/RemoteComponentPreviewWrapper.kt
+index 1111111..2222222 100644
+--- a/androidx/wear/compose/remote/material3/previews/utils/RemoteComponentPreviewWrapper.kt
++++ b/androidx/wear/compose/remote/material3/previews/utils/RemoteComponentPreviewWrapper.kt
+@@ -31,8 +31,9 @@ class RemoteComponentPreviewWrapper : PreviewWrapperProvider {
+         RemoteContentPreview {
+             RemoteBox(
+                 RemoteModifier.fillMaxSize(),
+                 contentAlignment = RemoteAlignment.Center,
+-                content = content,
+-            )
++            ) {
++                content()
++            }
+         }
+     }
+ }
