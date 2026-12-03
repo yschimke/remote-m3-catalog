@@ -156,6 +156,7 @@ private const val LevelRailSweepAngle = 72f
   secondary = true,
 )
 annotation class RemoteStepperKitCells
+
 @CatalogComponent(
   id = "Stepper",
   group = "Steppers",
@@ -209,7 +210,10 @@ fun ValueStepperRemote() = RemoteSticker {
     // Up at the top and down at the bottom, which is how the buttons are stacked and how the kit
     // draws them: the DECREASE button sits at the bottom of the display.
     decreaseIcon = {
-      RemoteIcon(Icons.Filled.KeyboardArrowDown.asCatalogRemoteIcon(), contentDescription = "Less".rs)
+      RemoteIcon(
+        Icons.Filled.KeyboardArrowDown.asCatalogRemoteIcon(),
+        contentDescription = "Less".rs,
+      )
     },
     increaseIcon = {
       RemoteIcon(Icons.Filled.KeyboardArrowUp.asCatalogRemoteIcon(), contentDescription = "More".rs)
@@ -222,7 +226,8 @@ fun ValueStepperRemote() = RemoteSticker {
     valueRange = 0f..1f,
     colors =
       if (buttonFill) RemoteStepperDefaults.stepperColors()
-      else RemoteStepperDefaults.stepperColors(buttonContainerColor = RemoteColor(Color.Transparent)),
+      else
+        RemoteStepperDefaults.stepperColors(buttonContainerColor = RemoteColor(Color.Transparent)),
   ) {
     // The kit's `Icon` axis, as what the content slot holds. `Icons.Filled.Settings` is the Wear
     // sibling's glyph for this cell, and now literally the same `ImageVector` rather than a

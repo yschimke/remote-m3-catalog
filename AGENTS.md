@@ -34,8 +34,7 @@ two PRs, one per repository.
   pull the stable BOM into this module.
 - **The Remote trio moves together.** `compose-remote`, `wear-compose-remote` and `glance-wear` share
   a `remote-creation*` base, and a skewed pair fails inside the player at render time, not compile
-  time. Bump all three in one PR and read the visual diff. The snapshot lane is the one deliberate
-  exception (see **Dependencies**).
+  time. Bump all three in one PR and read the visual diff.
 - **The catalog is design-led, and it is in the parity scan.** `design-parity.yml` runs one job,
   publishing `design-parity/remote-m3`. A divergence from the kit is a defect in this code. Where the
   Remote library genuinely cannot draw what the kit specifies, say so in the caption or KDoc rather
@@ -43,9 +42,9 @@ two PRs, one per repository.
 - **One design map per checkout, and here it is this sheet's.** design-parity reads
   `<repoRoot>/design-map.json` and nothing else. The committed `design-map.json`,
   `design-map-variants.json`, `design/pages/pages.json`, `kit-cells.json` and
-  `docs/KIT_COVERAGE.md` all describe `:remote-catalog` on the **released** lane;
-  `scripts/design-map.sh` defaults to `remote-catalog`. Regenerate them only after discovering with
-  `-PremoteSnapshot=` (see **Dependencies**). Local-run traps:
+  `docs/KIT_COVERAGE.md` all describe `:remote-catalog` on the released alphas;
+  `scripts/design-map.sh` defaults to `remote-catalog`. Regenerate them after a plain discovery,
+  never after a `-PremoteSnapshot=<id>` probe run (see **Dependencies**). Local-run traps:
   [docs/PARITY_LOCAL.md](docs/PARITY_LOCAL.md).
 - **The page join is projected from that map.** `node scripts/import-figma-pages.mjs --relink`
   rebuilds `design/pages/pages.json` from it. Without it the publisher falls back to component-level
@@ -423,7 +422,7 @@ On a shared developer host, automated builds use [`scripts/agent-gradle.sh`](scr
 instead of invoking `build-brief` directly:
 
 ```
-scripts/agent-gradle.sh :remote-catalog:composePreviewDiscover -PremoteSnapshot=
+scripts/agent-gradle.sh :remote-catalog:composePreviewDiscover
 scripts/agent-gradle.sh --exclusive :remote-catalog:assembleDebug :remote-catalog:composePreviewDiscover test
 ```
 
@@ -541,43 +540,25 @@ Wrapping changes none of the verification rules below; run the same tasks throug
   here. Its overlay is applied to the runner's checkout and thrown away; state lives on
   `snapshot-probe/remote-m3` in the output repository. **A snapshot pin must never change what the
   BUILD resolves** — `gradle/libs.versions.toml` stays on released alphas.
-- **The snapshot LANE is selected by a FILE, not a flag.** `.github/ci/remote-snapshot-pin` — one line,
-  an androidx.dev build id or `latest` — repoints `:remote-catalog`: `settings.gradle.kts` adds the
-  repository behind a `content` filter admitting the Remote groups and nothing else, and
-  `remote-catalog/build.gradle.kts` applies the `1.0.0-SNAPSHOT` substitution to that module's own
-  configurations. Both read the pin file, with `-PremoteSnapshot=<id>` as a per-invocation override; an
-  empty or absent pin is the released line.
-
-  **It reads the file rather than requiring a property because a property could not reach the render.**
-  The publishing workflows render through reusable workflows this repo cannot pass arguments to, and
-  their one hook — `design-map-command` — runs after the render, so a `remoteSnapshot=` there reaches
-  the map and not the stickers. `src/released/kotlin` and `src/snapshot/kotlin` are the lanes' source
-  sets, exactly one on the path at a time, and the tests recording library behaviour (`knownDuplicate`,
-  `knownBlank`) branch on `wearm3.remoteLane` because those lists are claims about a library the lane
-  changes.
-- **Re-discover on the released lane before regenerating any committed record.** `design-map.json`,
-  `kit-cells.json` and `docs/KIT_COVERAGE.md` are projected from `build/compose-previews/previews.json`,
-  and a snapshot-lane run leaves that manifest holding components `main` does not have — regenerating
-  then commits a snapshot-only component into a record CI validates on the released lane. Restore it
-  with `./gradlew :remote-catalog:composePreviewDiscover -PremoteSnapshot=` — an EMPTY property,
-  passed explicitly, because the pin file is on by default.
-- **The published `remote-m3` SHEET and BOARD are both drawn on the SNAPSHOT lane**, at the one pinned
-  build id, read by `design-artifacts.yml` (the sheet) and `design-parity.yml` (the board). The sheet
-  reproduces a kit whose components `remote-material3` has only just begun publishing, so a sheet
-  restricted to the released line would report those kit sets as undrawn for as long as the release
-  takes. **The two move together or not at all**: a board scoring a sheet built from different bytes
-  makes every difference unattributable, which is why the pin is one file rather than a literal in each.
-  **Pinned, never `latest`** — a floating pin would move the verdict with no commit to explain it. Bump
-  deliberately and read the visual diff; the pin is in the parity job's `cache-paths` so a bump forces
-  a re-render. The cost: neither is reproducible from released artifacts alone, and androidx.dev does
-  not keep builds forever. See
-  [`.github/ci/README-remote-snapshot-pin.md`](.github/ci/README-remote-snapshot-pin.md).
+- **Everything is built on the released alphas.** There is no in-tree snapshot pin: `remote-material3`
+  alpha17 ships every component (selection rows, slider, stepper, edge button, linear progress, the
+  named button and icon-button colour factories, the card container painter) the published sheet and
+  board used to need an androidx.dev snapshot for, so both are reproducible from Maven again and
+  `remote-catalog/src/main` is the only source set. `-PremoteSnapshot=<androidx.dev build id>` remains
+  as an opt-in probe: `settings.gradle.kts` adds the repository behind a `content` filter admitting
+  the Remote groups and nothing else, and `remote-catalog/build.gradle.kts` applies the
+  `1.0.0-SNAPSHOT` substitution to that module's own configurations. The tests recording library
+  behaviour (`knownDuplicate`, `knownBlank`) branch on `wearm3.remoteLane` so a probe run can carry
+  its own expectations.
+- **Never regenerate a committed record after a probe run.** `design-map.json`, `kit-cells.json` and
+  `docs/KIT_COVERAGE.md` are projected from `build/compose-previews/previews.json`; re-run a plain
+  `./gradlew :remote-catalog:composePreviewDiscover` first.
 - **A component this catalog is WAITING FOR is tracked by SYMBOL, in `AWAITED_API`**
   (`scripts/remote-snapshot-probe.py`). Each entry names the class the library would have to publish,
   what drawing it would unlock, and a link to the upstream change. Watch the SYMBOL, never the change: a
   merged change is not a published artifact. Retire an entry the week it lands — a watch reporting
   "present" every week is the same silence-by-noise `PROBES` avoids.
-- **Glance Wear is held at its release even on the snapshot lane**, behind a second opt-in
+- **Glance Wear is held at its release even on a snapshot probe**, behind a second opt-in
   (`-PremoteSnapshotGlance=true`). `WearWidgetPreview` gained a `boolean` parameter after alpha17, and
   this module's sources recompile against it fine. What does not is
   `ee.schimke.composeai:wear-preview-runtime`, whose `CapturingWearWidgetPreview` is a pre-compiled call
@@ -598,7 +579,7 @@ Wrapping changes none of the verification rules below; run the same tasks throug
 
 ```sh
 ./gradlew :remote-catalog:assembleDebug \
-          :remote-catalog:composePreviewDiscover -PremoteSnapshot= \
+          :remote-catalog:composePreviewDiscover \
           test ktfmtCheck
 ```
 

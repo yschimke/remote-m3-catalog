@@ -28,45 +28,21 @@ dependencyResolutionManagement {
       content { includeGroup("ee.schimke.wearcmp") }
     }
 
-    // ── The androidx.dev snapshot lane, PINNED IN-TREE and GROUP-FENCED ───────────────────────
-    // Selected by `.github/ci/remote-snapshot-pin` — one line, an androidx.dev build id or
-    // `latest` — with `-PremoteSnapshot=<id>` as a per-invocation override and an empty or absent
-    // pin file meaning the released line.
+    // ── The androidx.dev snapshot lane: OPT-IN, PROBE-ONLY, GROUP-FENCED ────────────────────────
+    // `-PremoteSnapshot=<androidx.dev build id | latest>` points the Remote Compose groups at an
+    // androidx.dev snapshot for one invocation (`remote-snapshot-probe.yml` uses it to measure the
+    // next line before it ships). Absent or blank, every build — CI, the published sheet and the
+    // design-parity board — is on the released alphas in `libs.versions.toml`.
     //
-    // IT READS THE FILE rather than requiring the property because a Gradle property is not
-    // reachable from where it has to be. `design-artifacts.yml` renders this catalog through a
-    // reusable workflow it cannot pass arguments to, and the one hook it does have —
-    // `design-map-command` — is documented as running "before every step that READS the map",
-    // which is after the render, not before it. Appending `remoteSnapshot=` to `gradle.properties`
-    // there therefore reached the design map and not the stickers: run #164 rendered 392 previews
-    // on the released lane at 20:00:40 and projected a 419-preview map at 20:07:49, so the eleven
-    // snapshot-only cells were declared with no sticker behind them and every job stayed green.
-    // A file the checkout already carries is reachable from every invocation, including that one.
+    // There is no in-tree pin any more: `remote-material3` alpha17 ships every component the pinned
+    // snapshot used to be needed for, so the sheet is reproducible from released artifacts again.
     //
-    // The `content` filter is what makes the lane SAFE rather than merely off by default. A
-    // settings-level repository is visible to every project, so scoping matters twice over: this
-    // one can only ever serve the Remote groups, so nothing outside the Remote Compose line can
-    // resolve from a snapshot by accident.
-    //
-    // The version substitution that actually selects `1.0.0-SNAPSHOT` is deliberately NOT here —
-    // it lives in `remote-catalog/build.gradle.kts` as a resolution strategy on that module's own
-    // configurations, which is a second, independent fence: even if a coordinate did become
-    // shared, a module that does not opt in would keep resolving the pinned alpha.
-    // A PRESENT property wins outright, blank included — `-PremoteSnapshot=` is how you force the
-    // released lane for one invocation now that the pin file is on by default, and it can only mean
-    // that if a blank property is distinguished from an absent one before the file is consulted.
-    val remoteSnapshotProperty = providers.gradleProperty("remoteSnapshot").orNull
+    // The `content` filter keeps the lane SAFE: a settings-level repository is visible to every
+    // project, so this one can only ever serve the Remote groups. The version substitution that
+    // selects `1.0.0-SNAPSHOT` lives in `remote-catalog/build.gradle.kts`, a second fence that only
+    // that module opts in to.
     val remoteSnapshot =
-      if (remoteSnapshotProperty != null) {
-        remoteSnapshotProperty.takeIf { it.isNotBlank() }
-      } else {
-        rootDir
-          .resolve(".github/ci/remote-snapshot-pin")
-          .takeIf { it.isFile }
-          ?.readText()
-          ?.trim()
-          ?.takeIf { it.isNotBlank() }
-      }
+      providers.gradleProperty("remoteSnapshot").orNull?.takeIf { it.isNotBlank() }
     if (remoteSnapshot != null) {
       val path = if (remoteSnapshot == "latest") "latest" else "builds/$remoteSnapshot"
       maven("https://androidx.dev/snapshots/$path/artifacts/repository") {

@@ -9,22 +9,23 @@ import androidx.wear.compose.remote.material3.RemoteButtonColors
 import androidx.wear.compose.remote.material3.RemoteButtonDefaults
 import androidx.wear.compose.remote.material3.RemoteMaterialTheme
 
-// THE SNAPSHOT LANE'S BUTTON PALETTE — the same four emphases, named by the library.
+// THE BUTTON PALETTE — the kit's four emphases, named by the library.
 //
-// The counterpart of this file under `src/released` transcribes three theme-role pairs because
-// `remote-material3` 1.0.0-alpha10 publishes only the generic `buttonColors()`. Since that release
-// the library has grown `filledTonalButtonColors()`, `filledVariantButtonColors()` and
+// `remote-material3` 1.0.0-alpha10 published only the generic `buttonColors()`, so this sheet used
+// to
+// transcribe three theme-role pairs through it. Since then (shipped by alpha17) the library has
+// grown `filledTonalButtonColors()`, `filledVariantButtonColors()` and
 // `outlinedButtonColors()` — the same three `RemoteIconButtonDefaults` grew for the icon-button
 // family, which this sheet has been calling since `RemoteIconButtonPalette.kt` split. The plain
 // button family was simply never moved across with it.
 //
 // THE ENABLED COLOURS ARE UNCHANGED. `filled` is `primary` / `onPrimary`, `filledVariant` is
 // `primaryContainer` / `onPrimaryContainer`, `tonal` is `surfaceContainer` / `onSurface`,
-// `outlined` is transparent over `onSurface` — the pairs the released lane already names. So every
-// `Icon=No, Disabled=No` base cell renders the same on both lanes, and a difference in one of them
-// would be a regression rather than the point.
+// `outlined` is transparent over `onSurface` — the pairs the old transcription named. So every
+// `Icon=No, Disabled=No` base cell renders as it did, and a difference in one of them would be a
+// regression rather than the point.
 //
-// THE OTHER SIX COLOURS ARE THE POINT, and they are what the released lane cannot reach:
+// THE OTHER SIX COLOURS ARE THE POINT, and they are what the transcription could not reach:
 //
 //   * `disabledContainerColor` / `disabledContentColor`. Written out through
 //     `buttonColors(containerColor = …, contentColor = …)` these stay at the FILLED style's
@@ -39,11 +40,7 @@ import androidx.wear.compose.remote.material3.RemoteMaterialTheme
 //     factories fix.
 //
 // So the `disabled` and `icon*` cells of `Button/Tonal`, `/FilledVariant`, `/Outlined` and
-// `Button/Compact` are expected to CHANGE on this lane, and to change towards their kit nodes.
-// That is the render difference this file is here to produce.
-//
-// When the factories ship in a release: delete the `src/released` sibling, move this file into
-// `src/main`, and the lane split for buttons is over.
+// `Button/Compact` draw from the library's factories, which move them towards their kit nodes.
 
 /** The kit's `Filled` emphasis, and the library's own default. */
 @Composable
@@ -66,10 +63,10 @@ internal fun remoteTonalButtonColors(): RemoteButtonColors =
 /**
  * The kit's `Child (No background)` column — a label on whatever is behind it.
  *
- * The ONE function this file does not delegate, and deliberately identical to its released
- * sibling: the snapshot line grew `filledTonalButtonColors`, `filledVariantButtonColors` and
- * `outlinedButtonColors` and no child factory, so there is nothing to call. Wear builds
- * `childButtonColors()` from exactly these four, which is what makes the transcription safe.
+ * The ONE function this file does not delegate, and deliberately hand-written: the library grew
+ * `filledTonalButtonColors`, `filledVariantButtonColors` and `outlinedButtonColors` and no child
+ * factory, so there is nothing to call. Wear builds `childButtonColors()` from exactly these four,
+ * which is what makes the transcription safe.
  */
 @Composable
 internal fun remoteChildButtonColors(): RemoteButtonColors =

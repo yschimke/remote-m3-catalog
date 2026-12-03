@@ -85,7 +85,7 @@ jobs:
           # `.github/workflows/design-artifacts.yml`, and started an assemble, a discovery and a
           # render that no line of it could reach. A sibling workflow is not an input to any check
           # here; `.github/actions/**`, `.github/scripts/**` and `.github/ci/**` ARE (the setup
-          # action, `test-agent-gradle.sh`, the snapshot pin Gradle reads), so they are deliberately
+          # action, `test-agent-gradle.sh`, the pinned refs CI reads), so they are deliberately
           # absent from this list and keep the full run.
           if grep -qvE '^(LICENSE|.*\.md|docs/.*|\.github/workflows/[^/]+\.yml)$' <<<"$files"; then
             echo 'inert=false' >> "$GITHUB_OUTPUT"
@@ -121,17 +121,10 @@ jobs:
       # Discovery is the real contract for a design catalog: it is what proves every `@Preview` the
       # spec names still exists and still compiles against the alpha Remote Compose line, and it
       # turns the `@CatalogComponent` annotations into the published inventory.
-      #
-      # `-PremoteSnapshot=` — an EMPTY property — forces the RELEASED lane. It is load-bearing:
-      # `.github/ci/remote-snapshot-pin` turns the snapshot lane on by default for every Gradle
-      # invocation (see AGENTS.md -> Dependencies), and the records checked below (`design-map.json`,
-      # `kit-cells.json`, `design/pages/pages.json`, `docs/KIT_COVERAGE.md`) are committed and
-      # describe the released line. Let the default through and this manifest holds snapshot-only
-      # components, every `--check` reports stale against a sheet nobody committed, and regenerating
-      # at that point would commit those components into a record CI validates on the released lane.
+
       - name: Discover previews
         if: needs.changes.outputs.inert != 'true'
-        run: ./gradlew :remote-catalog:composePreviewDiscover -PremoteSnapshot= --stacktrace
+        run: ./gradlew :remote-catalog:composePreviewDiscover --stacktrace
 
       # The second sheet, `remote-widgets` (Mobile Launcher Widgets). Same contract — discovery is
       # what turns its annotations into an inventory — and `check` carries

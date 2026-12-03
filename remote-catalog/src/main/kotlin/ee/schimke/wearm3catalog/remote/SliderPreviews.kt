@@ -307,6 +307,7 @@ import ee.schimke.composeai.preview.OverrideVariant
   secondary = true,
 )
 annotation class RemoteSliderKitCells
+
 @CatalogComponent(
   id = "Slider",
   group = "Sliders",
@@ -344,7 +345,6 @@ fun ValueSliderRemote() = RemoteSticker {
     // so the knob's default computes it rather than pinning `true`, and a step count past the
     // recommended maximum still reports what the component would actually do. The Wear sibling
     // computes the same default from the same constant.
-    segmented =
-      previewOverrideBoolean("segmented", steps <= RemoteSliderDefaults.MaxSegmentSteps),
+    segmented = previewOverrideBoolean("segmented", steps <= RemoteSliderDefaults.MaxSegmentSteps),
   )
 }

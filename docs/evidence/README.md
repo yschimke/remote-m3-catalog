@@ -62,5 +62,5 @@ baseline, that is max alpha 31, the same container colour, and no pixel above th
 `remote-m3-edge-button-label-spill-break.png` is a retired snapshot-lane baseline: build `16399547`
 reduced its measured overhang to 0dp and the
 [yschimke/wear-m3-catalog#249](https://github.com/yschimke/wear-m3-catalog/issues/249) probe was
-removed. It remains as the record of the fixed defect; it cannot be reproduced with an empty
-`-PremoteSnapshot=` because the component is absent from the released alphas.
+removed. It remains as the record of the fixed defect; the edge button has since shipped in
+`remote-material3` alpha17, so it is drawn on the released alphas now.

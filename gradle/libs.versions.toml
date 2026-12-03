@@ -165,11 +165,10 @@ rcPlayers = "4.1.0"
 materialkolor = "5.0.1"
 
 # ── Remote Compose, for `:remote-catalog` only ──────────────────────────────────────────────────
-# The released Remote Compose trio. The snapshot lane replaces all three groups together, because a
-# skewed trio fails inside the player rather than at compile time (compose-ai-tools records what
-# that cost: a `NoClassDefFoundError` in `RemoteButton` and a wear pin that briefly did not exist at
-# all). The repository and substitution are selected by `.github/ci/remote-snapshot-pin`; an empty
-# `-PremoteSnapshot=` selects these released coordinates for normal CI.
+# The released Remote Compose trio, which every build uses. A `-PremoteSnapshot=<id>` probe replaces
+# all three groups together, because a skewed trio fails inside the player rather than at compile
+# time (compose-ai-tools records what that cost: a `NoClassDefFoundError` in `RemoteButton` and a
+# wear pin that briefly did not exist at all).
 #
 # The Wear sheet (`:catalog` in yschimke/wear-m3-catalog) is on the stable Compose BOM and the Wear
 # Compose beta line; this one deliberately is not, which is why the two were always separate

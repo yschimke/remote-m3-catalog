@@ -3,8 +3,8 @@
 package ee.schimke.wearm3catalog.remote.uid
 
 import androidx.compose.remote.creation.compose.modifier.RemoteModifier
-import androidx.compose.remote.creation.compose.state.asRdp
 import androidx.compose.remote.creation.compose.state.rb
+import androidx.compose.remote.creation.compose.state.rdp
 import androidx.compose.runtime.Composable
 import androidx.wear.compose.material3.CircularProgressIndicatorDefaults
 import ee.schimke.composeai.daemon.rememberOverridableRemoteFloat
@@ -202,8 +202,8 @@ fun CircularProgressRemote() = RemoteSticker {
   val progress = rememberOverridableRemoteFloat("progress", previewOverrideFloat("progress", 0.6f))
   val stroke =
     if (previewOverrideChoice("stroke", "medium", listOf("medium", "small")) == "small")
-      CircularProgressIndicatorDefaults.smallStrokeWidth.asRdp()
-    else CircularProgressIndicatorDefaults.largeStrokeWidth.asRdp()
+      CircularProgressIndicatorDefaults.smallStrokeWidth.value.rdp
+    else CircularProgressIndicatorDefaults.largeStrokeWidth.value.rdp
   if (
     previewOverrideChoice("mode", "determinate", listOf("determinate", "indeterminate")) ==
       "indeterminate"

@@ -1121,6 +1121,18 @@
         {
           "ref": "figma:B24oss2tTeXAFykyeyusz0/39880:105631",
           "state": "title-and-subtitle-outlined-gallery-2"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38437:5776",
+          "state": "background-image"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/39662:45964",
+          "state": "with-subtitle-background-image"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/39649:36537",
+          "state": "title-and-subtitle-background-image"
         }
       ],
       "refSet": "figma:B24oss2tTeXAFykyeyusz0/38437:5746",
@@ -1219,6 +1231,18 @@
         {
           "previewId": "ee.schimke.wearm3catalog.remote.CatalogPreviewsKt.TitleCardRemote_width=227dp,height=200dp,dpi=320_VARIANT_title-and-subtitle-outlined-gallery-2",
           "state": "title-and-subtitle-outlined-gallery-2"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.CatalogPreviewsKt.TitleCardRemote_width=227dp,height=200dp,dpi=320_VARIANT_background-image",
+          "state": "background-image"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.CatalogPreviewsKt.TitleCardRemote_width=227dp,height=200dp,dpi=320_VARIANT_with-subtitle-background-image",
+          "state": "with-subtitle-background-image"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.CatalogPreviewsKt.TitleCardRemote_width=227dp,height=200dp,dpi=320_VARIANT_title-and-subtitle-background-image",
+          "state": "title-and-subtitle-background-image"
         }
       ]
     },
@@ -2061,6 +2085,20 @@
       ]
     },
     {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/EdgeButtonPreviews.kt#EdgeButtonRemote",
+      "source": "figma",
+      "ref": "figma:B24oss2tTeXAFykyeyusz0/36601:6587",
+      "refSet": "figma:B24oss2tTeXAFykyeyusz0/36601:6586",
+      "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320"
+    },
+    {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/LinearProgressPreviews.kt#LinearProgressRemote",
+      "source": "figma",
+      "ref": "figma:B24oss2tTeXAFykyeyusz0/45011:259221",
+      "refSet": "figma:B24oss2tTeXAFykyeyusz0/45011:259051",
+      "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320"
+    },
+    {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/ListHeaderPreviews.kt#ListHeaderRemote",
       "source": "figma",
       "ref": [
@@ -2352,6 +2390,27 @@
       ]
     },
     {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#CheckboxRowRemote",
+      "source": "figma",
+      "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85642",
+      "refSet": "figma:B24oss2tTeXAFykyeyusz0/35276:84869",
+      "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320"
+    },
+    {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#RadioRowRemote",
+      "source": "figma",
+      "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85655",
+      "refSet": "figma:B24oss2tTeXAFykyeyusz0/35276:84869",
+      "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320"
+    },
+    {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#SwitchRowRemote",
+      "source": "figma",
+      "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85629",
+      "refSet": "figma:B24oss2tTeXAFykyeyusz0/35276:84869",
+      "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320"
+    },
+    {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/ShapePreviews.kt#MaterialShapesRemote",
       "source": "figma",
       "ref": [
@@ -2637,6 +2696,20 @@
           "size": "heart"
         }
       ]
+    },
+    {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SliderPreviews.kt#ValueSliderRemote",
+      "source": "figma",
+      "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37256",
+      "refSet": "figma:B24oss2tTeXAFykyeyusz0/34828:79081",
+      "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320"
+    },
+    {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/StepperPreviews.kt#ValueStepperRemote",
+      "source": "figma",
+      "ref": "figma:B24oss2tTeXAFykyeyusz0/45007:258717",
+      "refSet": "figma:B24oss2tTeXAFykyeyusz0/44993:61162",
+      "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320"
     }
   ]
 }

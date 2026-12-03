@@ -3846,6 +3846,96 @@
               "kitValue": "Yes"
             }
           ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.CatalogPreviewsKt.TitleCardRemote_width=227dp,height=200dp,dpi=320_VARIANT_background-image",
+          "name": "background-image",
+          "seeds": [
+            {
+              "key": "Layout type",
+              "raw": "Title Card 1",
+              "kitAxis": "Layout type",
+              "kitValue": "Title Card 1"
+            },
+            {
+              "key": "Style",
+              "raw": "Background Image",
+              "kitAxis": "Style",
+              "kitValue": "Background Image"
+            },
+            {
+              "key": "Content type",
+              "raw": "Text",
+              "kitAxis": "Content type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Interactive",
+              "raw": "Yes",
+              "kitAxis": "Interactive",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.CatalogPreviewsKt.TitleCardRemote_width=227dp,height=200dp,dpi=320_VARIANT_with-subtitle-background-image",
+          "name": "with-subtitle-background-image",
+          "seeds": [
+            {
+              "key": "Layout type",
+              "raw": "Title Card 2",
+              "kitAxis": "Layout type",
+              "kitValue": "Title Card 2"
+            },
+            {
+              "key": "Style",
+              "raw": "Background Image",
+              "kitAxis": "Style",
+              "kitValue": "Background Image"
+            },
+            {
+              "key": "Content type",
+              "raw": "Text",
+              "kitAxis": "Content type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Interactive",
+              "raw": "Yes",
+              "kitAxis": "Interactive",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.CatalogPreviewsKt.TitleCardRemote_width=227dp,height=200dp,dpi=320_VARIANT_title-and-subtitle-background-image",
+          "name": "title-and-subtitle-background-image",
+          "seeds": [
+            {
+              "key": "Layout type",
+              "raw": "Title Card 3",
+              "kitAxis": "Layout type",
+              "kitValue": "Title Card 3"
+            },
+            {
+              "key": "Style",
+              "raw": "Background Image",
+              "kitAxis": "Style",
+              "kitValue": "Background Image"
+            },
+            {
+              "key": "Content type",
+              "raw": "Text",
+              "kitAxis": "Content type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Interactive",
+              "raw": "Yes",
+              "kitAxis": "Interactive",
+              "kitValue": "Yes"
+            }
+          ]
         }
       ]
     },
@@ -5594,6 +5684,2032 @@
       ]
     },
     {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/EdgeButtonPreviews.kt#EdgeButtonRemote",
+      "componentId": "EdgeButton",
+      "reference": "figma:B24oss2tTeXAFykyeyusz0/36601:6587",
+      "basePreviewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320",
+      "renders": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_extra-small",
+          "name": "extra-small",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_extra-small-disabled",
+          "name": "extra-small-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_disabled",
+          "name": "disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_medium",
+          "name": "medium",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_medium-disabled",
+          "name": "medium-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_large",
+          "name": "large",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_large-disabled",
+          "name": "large-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-extra-small",
+          "name": "icon-extra-small",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-extra-small-disabled",
+          "name": "icon-extra-small-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon",
+          "name": "icon",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-disabled",
+          "name": "icon-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-medium",
+          "name": "icon-medium",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-medium-disabled",
+          "name": "icon-medium-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-large",
+          "name": "icon-large",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-large-disabled",
+          "name": "icon-large-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled",
+              "kitAxis": "Style",
+              "kitValue": "Filled"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-extra-small",
+          "name": "filled-variant-extra-small",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-extra-small-disabled",
+          "name": "filled-variant-extra-small-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant",
+          "name": "filled-variant",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-disabled",
+          "name": "filled-variant-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-medium",
+          "name": "filled-variant-medium",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-medium-disabled",
+          "name": "filled-variant-medium-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-large",
+          "name": "filled-variant-large",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-large-disabled",
+          "name": "filled-variant-large-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-extra-small",
+          "name": "filled-variant-icon-extra-small",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-extra-small-disabled",
+          "name": "filled-variant-icon-extra-small-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon",
+          "name": "filled-variant-icon",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-disabled",
+          "name": "filled-variant-icon-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-medium",
+          "name": "filled-variant-icon-medium",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-medium-disabled",
+          "name": "filled-variant-icon-medium-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-large",
+          "name": "filled-variant-icon-large",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-large-disabled",
+          "name": "filled-variant-icon-large-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Filled Variant",
+              "kitAxis": "Style",
+              "kitValue": "Filled Variant"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-extra-small",
+          "name": "tonal-extra-small",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-extra-small-disabled",
+          "name": "tonal-extra-small-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal",
+          "name": "tonal",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-disabled",
+          "name": "tonal-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-medium",
+          "name": "tonal-medium",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-medium-disabled",
+          "name": "tonal-medium-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-large",
+          "name": "tonal-large",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-large-disabled",
+          "name": "tonal-large-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-extra-small",
+          "name": "tonal-icon-extra-small",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-extra-small-disabled",
+          "name": "tonal-icon-extra-small-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon",
+          "name": "tonal-icon",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-disabled",
+          "name": "tonal-icon-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-medium",
+          "name": "tonal-icon-medium",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-medium-disabled",
+          "name": "tonal-icon-medium-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-large",
+          "name": "tonal-icon-large",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-large-disabled",
+          "name": "tonal-icon-large-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Tonal",
+              "kitAxis": "Style",
+              "kitValue": "Tonal"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-extra-small",
+          "name": "outlined-extra-small",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-extra-small-disabled",
+          "name": "outlined-extra-small-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined",
+          "name": "outlined",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-disabled",
+          "name": "outlined-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-medium",
+          "name": "outlined-medium",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-medium-disabled",
+          "name": "outlined-medium-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-large",
+          "name": "outlined-large",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-large-disabled",
+          "name": "outlined-large-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Text",
+              "kitAxis": "Type",
+              "kitValue": "Text"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-extra-small",
+          "name": "outlined-icon-extra-small",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-extra-small-disabled",
+          "name": "outlined-icon-extra-small-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon",
+          "name": "outlined-icon",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-disabled",
+          "name": "outlined-icon-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Default",
+              "kitAxis": "Size",
+              "kitValue": "Default"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-medium",
+          "name": "outlined-icon-medium",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-medium-disabled",
+          "name": "outlined-icon-medium-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Large",
+              "kitAxis": "Size",
+              "kitValue": "Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-large",
+          "name": "outlined-icon-large",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-large-disabled",
+          "name": "outlined-icon-large-disabled",
+          "seeds": [
+            {
+              "key": "Style",
+              "raw": "Outline",
+              "kitAxis": "Style",
+              "kitValue": "Outline"
+            },
+            {
+              "key": "Type",
+              "raw": "Icon",
+              "kitAxis": "Type",
+              "kitValue": "Icon"
+            },
+            {
+              "key": "Size",
+              "raw": "Extra-Large",
+              "kitAxis": "Size",
+              "kitValue": "Extra-Large"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/LinearProgressPreviews.kt#LinearProgressRemote",
+      "componentId": "LinearProgressIndicator",
+      "reference": "figma:B24oss2tTeXAFykyeyusz0/45011:259221",
+      "basePreviewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320",
+      "renders": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_min",
+          "name": "min",
+          "seeds": [
+            {
+              "key": "progress",
+              "raw": "0.0",
+              "kitAxis": "Progress",
+              "kitValue": "Min"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_20",
+          "name": "20",
+          "seeds": [
+            {
+              "key": "progress",
+              "raw": "0.2",
+              "kitAxis": "Progress",
+              "kitValue": "20%"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_complete",
+          "name": "complete",
+          "seeds": [
+            {
+              "key": "progress",
+              "raw": "1.0",
+              "kitAxis": "Progress",
+              "kitValue": "Complete"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_min-small",
+          "name": "min-small",
+          "seeds": [
+            {
+              "key": "Progress",
+              "raw": "Min",
+              "kitAxis": "Progress",
+              "kitValue": "Min"
+            },
+            {
+              "key": "Context",
+              "raw": "In Component",
+              "kitAxis": "Context",
+              "kitValue": "In Component"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_20-small",
+          "name": "20-small",
+          "seeds": [
+            {
+              "key": "Progress",
+              "raw": "20%",
+              "kitAxis": "Progress",
+              "kitValue": "20%"
+            },
+            {
+              "key": "Context",
+              "raw": "In Component",
+              "kitAxis": "Context",
+              "kitValue": "In Component"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_small",
+          "name": "small",
+          "seeds": [
+            {
+              "key": "size",
+              "raw": "small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_complete-small",
+          "name": "complete-small",
+          "seeds": [
+            {
+              "key": "Progress",
+              "raw": "Complete",
+              "kitAxis": "Progress",
+              "kitValue": "Complete"
+            },
+            {
+              "key": "Context",
+              "raw": "In Component",
+              "kitAxis": "Context",
+              "kitValue": "In Component"
+            },
+            {
+              "key": "Size",
+              "raw": "Small",
+              "kitAxis": "Size",
+              "kitValue": "Small"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/ListHeaderPreviews.kt#ListHeaderRemote",
       "componentId": "ListHeader",
       "reference": "figma:B24oss2tTeXAFykyeyusz0/38977:66978",
@@ -6214,6 +8330,372 @@
       ]
     },
     {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#CheckboxRowRemote",
+      "componentId": "CheckboxButton",
+      "reference": "figma:B24oss2tTeXAFykyeyusz0/35326:85642",
+      "basePreviewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320",
+      "renders": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected",
+          "name": "unselected",
+          "seeds": [
+            {
+              "key": "checked",
+              "raw": "false",
+              "kitAxis": "Selected",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_split",
+          "name": "split",
+          "seeds": [
+            {
+              "key": "split",
+              "raw": "true",
+              "kitAxis": "Split (2 tap targets)",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_disabled",
+          "name": "disabled",
+          "seeds": [
+            {
+              "key": "enabled",
+              "raw": "false",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-split",
+          "name": "unselected-split",
+          "seeds": [
+            {
+              "key": "Selected",
+              "raw": "No",
+              "kitAxis": "Selected",
+              "kitValue": "No"
+            },
+            {
+              "key": "Split (2 tap targets)",
+              "raw": "Yes",
+              "kitAxis": "Split (2 tap targets)",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-disabled",
+          "name": "unselected-disabled",
+          "seeds": [
+            {
+              "key": "Selected",
+              "raw": "No",
+              "kitAxis": "Selected",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_split-disabled",
+          "name": "split-disabled",
+          "seeds": [
+            {
+              "key": "Split (2 tap targets)",
+              "raw": "Yes",
+              "kitAxis": "Split (2 tap targets)",
+              "kitValue": "Yes"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-split-disabled",
+          "name": "unselected-split-disabled",
+          "seeds": [
+            {
+              "key": "Selected",
+              "raw": "No",
+              "kitAxis": "Selected",
+              "kitValue": "No"
+            },
+            {
+              "key": "Split (2 tap targets)",
+              "raw": "Yes",
+              "kitAxis": "Split (2 tap targets)",
+              "kitValue": "Yes"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#RadioRowRemote",
+      "componentId": "RadioButton",
+      "reference": "figma:B24oss2tTeXAFykyeyusz0/35326:85655",
+      "basePreviewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320",
+      "renders": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected",
+          "name": "unselected",
+          "seeds": [
+            {
+              "key": "checked",
+              "raw": "false",
+              "kitAxis": "Selected",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_split",
+          "name": "split",
+          "seeds": [
+            {
+              "key": "split",
+              "raw": "true",
+              "kitAxis": "Split (2 tap targets)",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_disabled",
+          "name": "disabled",
+          "seeds": [
+            {
+              "key": "enabled",
+              "raw": "false",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-split",
+          "name": "unselected-split",
+          "seeds": [
+            {
+              "key": "Selected",
+              "raw": "No",
+              "kitAxis": "Selected",
+              "kitValue": "No"
+            },
+            {
+              "key": "Split (2 tap targets)",
+              "raw": "Yes",
+              "kitAxis": "Split (2 tap targets)",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-disabled",
+          "name": "unselected-disabled",
+          "seeds": [
+            {
+              "key": "Selected",
+              "raw": "No",
+              "kitAxis": "Selected",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_split-disabled",
+          "name": "split-disabled",
+          "seeds": [
+            {
+              "key": "Split (2 tap targets)",
+              "raw": "Yes",
+              "kitAxis": "Split (2 tap targets)",
+              "kitValue": "Yes"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-split-disabled",
+          "name": "unselected-split-disabled",
+          "seeds": [
+            {
+              "key": "Selected",
+              "raw": "No",
+              "kitAxis": "Selected",
+              "kitValue": "No"
+            },
+            {
+              "key": "Split (2 tap targets)",
+              "raw": "Yes",
+              "kitAxis": "Split (2 tap targets)",
+              "kitValue": "Yes"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#SwitchRowRemote",
+      "componentId": "SwitchButton",
+      "reference": "figma:B24oss2tTeXAFykyeyusz0/35326:85629",
+      "basePreviewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320",
+      "renders": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected",
+          "name": "unselected",
+          "seeds": [
+            {
+              "key": "checked",
+              "raw": "false",
+              "kitAxis": "Selected",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_split",
+          "name": "split",
+          "seeds": [
+            {
+              "key": "split",
+              "raw": "true",
+              "kitAxis": "Split (2 tap targets)",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_disabled",
+          "name": "disabled",
+          "seeds": [
+            {
+              "key": "enabled",
+              "raw": "false",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-split",
+          "name": "unselected-split",
+          "seeds": [
+            {
+              "key": "Selected",
+              "raw": "No",
+              "kitAxis": "Selected",
+              "kitValue": "No"
+            },
+            {
+              "key": "Split (2 tap targets)",
+              "raw": "Yes",
+              "kitAxis": "Split (2 tap targets)",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-disabled",
+          "name": "unselected-disabled",
+          "seeds": [
+            {
+              "key": "Selected",
+              "raw": "No",
+              "kitAxis": "Selected",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_split-disabled",
+          "name": "split-disabled",
+          "seeds": [
+            {
+              "key": "Split (2 tap targets)",
+              "raw": "Yes",
+              "kitAxis": "Split (2 tap targets)",
+              "kitValue": "Yes"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-split-disabled",
+          "name": "unselected-split-disabled",
+          "seeds": [
+            {
+              "key": "Selected",
+              "raw": "No",
+              "kitAxis": "Selected",
+              "kitValue": "No"
+            },
+            {
+              "key": "Split (2 tap targets)",
+              "raw": "Yes",
+              "kitAxis": "Split (2 tap targets)",
+              "kitValue": "Yes"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/ShapePreviews.kt#MaterialShapesRemote",
       "componentId": "Shape/MaterialShapes",
       "reference": "figma:B24oss2tTeXAFykyeyusz0/42284:176655",
@@ -6556,6 +9038,1060 @@
             {
               "key": "shape",
               "raw": "heart"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SliderPreviews.kt#ValueSliderRemote",
+      "componentId": "Slider",
+      "reference": "figma:B24oss2tTeXAFykyeyusz0/43711:37256",
+      "basePreviewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320",
+      "renders": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_three-increments-low",
+          "name": "three-increments-low",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Three",
+              "kitAxis": "Increments",
+              "kitValue": "Three"
+            },
+            {
+              "key": "Level",
+              "raw": "Low",
+              "kitAxis": "Level",
+              "kitValue": "Low"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_three-increments-low-disabled",
+          "name": "three-increments-low-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Three",
+              "kitAxis": "Increments",
+              "kitValue": "Three"
+            },
+            {
+              "key": "Level",
+              "raw": "Low",
+              "kitAxis": "Level",
+              "kitValue": "Low"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_three-increments",
+          "name": "three-increments",
+          "seeds": [
+            {
+              "key": "steps",
+              "raw": "2",
+              "kitAxis": "Increments",
+              "kitValue": "Three"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_three-increments-disabled",
+          "name": "three-increments-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Three",
+              "kitAxis": "Increments",
+              "kitValue": "Three"
+            },
+            {
+              "key": "Level",
+              "raw": "Mid",
+              "kitAxis": "Level",
+              "kitValue": "Mid"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_three-increments-full",
+          "name": "three-increments-full",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Three",
+              "kitAxis": "Increments",
+              "kitValue": "Three"
+            },
+            {
+              "key": "Level",
+              "raw": "Full",
+              "kitAxis": "Level",
+              "kitValue": "Full"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_three-increments-full-disabled",
+          "name": "three-increments-full-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Three",
+              "kitAxis": "Increments",
+              "kitValue": "Three"
+            },
+            {
+              "key": "Level",
+              "raw": "Full",
+              "kitAxis": "Level",
+              "kitValue": "Full"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_four-increments-low",
+          "name": "four-increments-low",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Four",
+              "kitAxis": "Increments",
+              "kitValue": "Four"
+            },
+            {
+              "key": "Level",
+              "raw": "Low",
+              "kitAxis": "Level",
+              "kitValue": "Low"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_four-increments-low-disabled",
+          "name": "four-increments-low-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Four",
+              "kitAxis": "Increments",
+              "kitValue": "Four"
+            },
+            {
+              "key": "Level",
+              "raw": "Low",
+              "kitAxis": "Level",
+              "kitValue": "Low"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_four-increments",
+          "name": "four-increments",
+          "seeds": [
+            {
+              "key": "steps",
+              "raw": "3",
+              "kitAxis": "Increments",
+              "kitValue": "Four"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_four-increments-disabled",
+          "name": "four-increments-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Four",
+              "kitAxis": "Increments",
+              "kitValue": "Four"
+            },
+            {
+              "key": "Level",
+              "raw": "Mid",
+              "kitAxis": "Level",
+              "kitValue": "Mid"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_four-increments-full",
+          "name": "four-increments-full",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Four",
+              "kitAxis": "Increments",
+              "kitValue": "Four"
+            },
+            {
+              "key": "Level",
+              "raw": "Full",
+              "kitAxis": "Level",
+              "kitValue": "Full"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_four-increments-full-disabled",
+          "name": "four-increments-full-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Four",
+              "kitAxis": "Increments",
+              "kitValue": "Four"
+            },
+            {
+              "key": "Level",
+              "raw": "Full",
+              "kitAxis": "Level",
+              "kitValue": "Full"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_low",
+          "name": "low",
+          "seeds": [
+            {
+              "key": "value",
+              "raw": "1.0",
+              "kitAxis": "Level",
+              "kitValue": "Low"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_low-disabled",
+          "name": "low-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Five",
+              "kitAxis": "Increments",
+              "kitValue": "Five"
+            },
+            {
+              "key": "Level",
+              "raw": "Low",
+              "kitAxis": "Level",
+              "kitValue": "Low"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_disabled",
+          "name": "disabled",
+          "seeds": [
+            {
+              "key": "enabled",
+              "raw": "false",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_full",
+          "name": "full",
+          "seeds": [
+            {
+              "key": "value",
+              "raw": "5.0",
+              "kitAxis": "Level",
+              "kitValue": "Full"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_full-disabled",
+          "name": "full-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Five",
+              "kitAxis": "Increments",
+              "kitValue": "Five"
+            },
+            {
+              "key": "Level",
+              "raw": "Full",
+              "kitAxis": "Level",
+              "kitValue": "Full"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_six-increments-low",
+          "name": "six-increments-low",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Six",
+              "kitAxis": "Increments",
+              "kitValue": "Six"
+            },
+            {
+              "key": "Level",
+              "raw": "Low",
+              "kitAxis": "Level",
+              "kitValue": "Low"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_six-increments-low-disabled",
+          "name": "six-increments-low-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Six",
+              "kitAxis": "Increments",
+              "kitValue": "Six"
+            },
+            {
+              "key": "Level",
+              "raw": "Low",
+              "kitAxis": "Level",
+              "kitValue": "Low"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_six-increments",
+          "name": "six-increments",
+          "seeds": [
+            {
+              "key": "steps",
+              "raw": "5",
+              "kitAxis": "Increments",
+              "kitValue": "Six"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_six-increments-disabled",
+          "name": "six-increments-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Six",
+              "kitAxis": "Increments",
+              "kitValue": "Six"
+            },
+            {
+              "key": "Level",
+              "raw": "Mid",
+              "kitAxis": "Level",
+              "kitValue": "Mid"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_six-increments-full",
+          "name": "six-increments-full",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Six",
+              "kitAxis": "Increments",
+              "kitValue": "Six"
+            },
+            {
+              "key": "Level",
+              "raw": "Full",
+              "kitAxis": "Level",
+              "kitValue": "Full"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_six-increments-full-disabled",
+          "name": "six-increments-full-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Six",
+              "kitAxis": "Increments",
+              "kitValue": "Six"
+            },
+            {
+              "key": "Level",
+              "raw": "Full",
+              "kitAxis": "Level",
+              "kitValue": "Full"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_seven-increments-low",
+          "name": "seven-increments-low",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Seven",
+              "kitAxis": "Increments",
+              "kitValue": "Seven"
+            },
+            {
+              "key": "Level",
+              "raw": "Low",
+              "kitAxis": "Level",
+              "kitValue": "Low"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_seven-increments-low-disabled",
+          "name": "seven-increments-low-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Seven",
+              "kitAxis": "Increments",
+              "kitValue": "Seven"
+            },
+            {
+              "key": "Level",
+              "raw": "Low",
+              "kitAxis": "Level",
+              "kitValue": "Low"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_seven-increments",
+          "name": "seven-increments",
+          "seeds": [
+            {
+              "key": "steps",
+              "raw": "6",
+              "kitAxis": "Increments",
+              "kitValue": "Seven"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_seven-increments-disabled",
+          "name": "seven-increments-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Seven",
+              "kitAxis": "Increments",
+              "kitValue": "Seven"
+            },
+            {
+              "key": "Level",
+              "raw": "Mid",
+              "kitAxis": "Level",
+              "kitValue": "Mid"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_seven-increments-full",
+          "name": "seven-increments-full",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Seven",
+              "kitAxis": "Increments",
+              "kitValue": "Seven"
+            },
+            {
+              "key": "Level",
+              "raw": "Full",
+              "kitAxis": "Level",
+              "kitValue": "Full"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_seven-increments-full-disabled",
+          "name": "seven-increments-full-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Seven",
+              "kitAxis": "Increments",
+              "kitValue": "Seven"
+            },
+            {
+              "key": "Level",
+              "raw": "Full",
+              "kitAxis": "Level",
+              "kitValue": "Full"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_continuous-low",
+          "name": "continuous-low",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Percentage",
+              "kitAxis": "Increments",
+              "kitValue": "Percentage"
+            },
+            {
+              "key": "Level",
+              "raw": "Low",
+              "kitAxis": "Level",
+              "kitValue": "Low"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_continuous-low-disabled",
+          "name": "continuous-low-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Percentage",
+              "kitAxis": "Increments",
+              "kitValue": "Percentage"
+            },
+            {
+              "key": "Level",
+              "raw": "Low",
+              "kitAxis": "Level",
+              "kitValue": "Low"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_continuous",
+          "name": "continuous",
+          "seeds": [
+            {
+              "key": "segmented",
+              "raw": "false",
+              "kitAxis": "Increments",
+              "kitValue": "Percentage"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_continuous-disabled",
+          "name": "continuous-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Percentage",
+              "kitAxis": "Increments",
+              "kitValue": "Percentage"
+            },
+            {
+              "key": "Level",
+              "raw": "Mid",
+              "kitAxis": "Level",
+              "kitValue": "Mid"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_continuous-full",
+          "name": "continuous-full",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Percentage",
+              "kitAxis": "Increments",
+              "kitValue": "Percentage"
+            },
+            {
+              "key": "Level",
+              "raw": "Full",
+              "kitAxis": "Level",
+              "kitValue": "Full"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_continuous-full-disabled",
+          "name": "continuous-full-disabled",
+          "seeds": [
+            {
+              "key": "Increments",
+              "raw": "Percentage",
+              "kitAxis": "Increments",
+              "kitValue": "Percentage"
+            },
+            {
+              "key": "Level",
+              "raw": "Full",
+              "kitAxis": "Level",
+              "kitValue": "Full"
+            },
+            {
+              "key": "Changed",
+              "raw": "No",
+              "kitAxis": "Changed",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/StepperPreviews.kt#ValueStepperRemote",
+      "componentId": "Stepper",
+      "reference": "figma:B24oss2tTeXAFykyeyusz0/45007:258717",
+      "basePreviewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320",
+      "renders": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_disabled",
+          "name": "disabled",
+          "seeds": [
+            {
+              "key": "enabled",
+              "raw": "false",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_no-button-fill",
+          "name": "no-button-fill",
+          "seeds": [
+            {
+              "key": "buttonFill",
+              "raw": "false",
+              "kitAxis": "Button Fill",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_icon",
+          "name": "icon",
+          "seeds": [
+            {
+              "key": "content",
+              "raw": "icon",
+              "kitAxis": "Icon",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_icon-disabled",
+          "name": "icon-disabled",
+          "seeds": [
+            {
+              "key": "Button Fill",
+              "raw": "Yes",
+              "kitAxis": "Button Fill",
+              "kitValue": "Yes"
+            },
+            {
+              "key": "Icon",
+              "raw": "Yes",
+              "kitAxis": "Icon",
+              "kitValue": "Yes"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_icon-no-button-fill",
+          "name": "icon-no-button-fill",
+          "seeds": [
+            {
+              "key": "Button Fill",
+              "raw": "No",
+              "kitAxis": "Button Fill",
+              "kitValue": "No"
+            },
+            {
+              "key": "Icon",
+              "raw": "Yes",
+              "kitAxis": "Icon",
+              "kitValue": "Yes"
+            },
+            {
+              "key": "Disabled",
+              "raw": "No",
+              "kitAxis": "Disabled",
+              "kitValue": "No"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_no-button-fill-disabled",
+          "name": "no-button-fill-disabled",
+          "seeds": [
+            {
+              "key": "Button Fill",
+              "raw": "No",
+              "kitAxis": "Button Fill",
+              "kitValue": "No"
+            },
+            {
+              "key": "Icon",
+              "raw": "No",
+              "kitAxis": "Icon",
+              "kitValue": "No"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
+            }
+          ]
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_icon-no-button-fill-disabled",
+          "name": "icon-no-button-fill-disabled",
+          "seeds": [
+            {
+              "key": "Button Fill",
+              "raw": "No",
+              "kitAxis": "Button Fill",
+              "kitValue": "No"
+            },
+            {
+              "key": "Icon",
+              "raw": "Yes",
+              "kitAxis": "Icon",
+              "kitValue": "Yes"
+            },
+            {
+              "key": "Disabled",
+              "raw": "Yes",
+              "kitAxis": "Disabled",
+              "kitValue": "Yes"
             }
           ]
         }

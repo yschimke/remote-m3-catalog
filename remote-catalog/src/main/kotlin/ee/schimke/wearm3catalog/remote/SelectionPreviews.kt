@@ -73,8 +73,8 @@ import ee.schimke.composeai.preview.OverrideVariant
 //     use it, and a Remote-only widening would trade a reported difference for an unreported one.
 
 /**
- * **Every cell the kit publishes for one selection `Type`** — `Selected` by
- * `Split (2 tap targets)` by `Disabled`, all eight drawn.
+ * **Every cell the kit publishes for one selection `Type`** — `Selected` by `Split (2 tap targets)`
+ * by `Disabled`, all eight drawn.
  *
  * A transcription of the Wear sibling's `SelectionCells` (`catalog/src/main/kotlin/…/sections/
  * SelectionButtons.kt`), cell name for cell name, because the axes are arguments to whichever
