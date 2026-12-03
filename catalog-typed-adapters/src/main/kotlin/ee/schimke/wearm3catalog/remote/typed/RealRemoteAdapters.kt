@@ -194,9 +194,10 @@ data class RealRemoteBoxProperties(val contentAlignment: String)
 /**
  * `layout/box` as `RemoteBox(modifier, contentAlignment) { content }`. The box's own
  * `contentAlignment` is written onto `RemoteAlignment`'s nine members, as the hand emitter writes
- * it. What the hand emitter ALSO does is hoist a child's `align` modifier into that argument, since
- * `RemoteBox`'s content has no scope to align from; a projection cannot read a child, so a design
- * that aligns a child is refused by the builder (see the design doc's "Parent-decided alignment").
+ * it. What the hand emitter ALSO does is hoist a child's `align` modifier into that argument. Since
+ * Remote Compose `1.0.0-alpha25` the content is a `RemoteBoxScope` slot, but the builder only knows
+ * Compose's `BoxScope`, so a design that aligns a child is still refused (see the design doc's
+ * "Parent-decided alignment").
  */
 class RealRemoteBoxAdapter(record: ComponentRecord) :
   TypedComponentAdapter<RealRemoteBoxProperties>("layout/box", record) {

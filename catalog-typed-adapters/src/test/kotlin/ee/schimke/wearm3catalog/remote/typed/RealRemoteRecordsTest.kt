@@ -52,10 +52,14 @@ class RealRemoteRecordsTest {
     assertEquals(3, records.getValue("RemoteButton").overloads.size)
   }
 
+  /**
+   * Since `1.0.0-alpha25`, `RemoteBox`'s content is a `RemoteBoxScope.() -> Unit`: a child can
+   * align itself from its own scope rather than the box hoisting it into `contentAlignment`.
+   */
   @Test
-  fun `a box's content has no scope to align a child from`() {
+  fun `a box's content is a RemoteBoxScope slot`() {
     val content = records.getValue("RemoteBox").parameters.single { it.name == "content" }
-    assertEquals(null, content.composableSlotReceiver)
+    assertEquals("${RealRemoteRecords.LAYOUT}.RemoteBoxScope", content.composableSlotReceiver)
   }
 
   @Test

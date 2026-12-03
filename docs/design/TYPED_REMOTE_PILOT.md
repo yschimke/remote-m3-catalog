@@ -184,8 +184,10 @@ so every authored modifier is refused.
 
 ### 4. Parent-decided alignment (compose-ui-builder: the projection's `align` handling)
 
-`RemoteBox`'s `content` is a plain `() -> Unit` with no scope, so a child cannot `align` itself.
-The hand emitter hoists the children's `align` modifier into the parent's
+Before Remote Compose `1.0.0-alpha25`, `RemoteBox`'s `content` was a plain `() -> Unit` with no
+scope, so a child could not `align` itself. Since alpha25 it is a `RemoteBoxScope.() -> Unit`, but
+the builder's alignment handling only recognises Compose's `BoxScope`, so the child is still
+refused — now as sitting "in a `RemoteBoxScope` slot" rather than "at the root". The hand emitter hoists the children's `align` modifier into the parent's
 `contentAlignment = RemoteAlignment.<corner>`. It refuses the design when the children disagree.
 The same applies to `layout/column`'s own `alignment` property, which says how the column sits in
 its parent.
@@ -194,9 +196,9 @@ A projection lowers one node and cannot read its children. The builder therefore
 ("aligns itself, which `Modifier.align` supplies from a box's scope"), and the pilot refuses the
 column's `alignment`.
 
-**What is needed:** a projection target value read from its slot's children, such as a
-"children's agreed alignment" value. Alternatively, a builder-side hoist for catalogs whose box has
-no scope.
+**What is needed:** the builder accepting `RemoteBoxScope` (a catalog-published box-scope receiver
+and its `align` callable) now that alpha25 provides one. Failing that, a projection target value
+read from its slot's children, such as a "children's agreed alignment" value.
 
 ### 5. The widget frame (compose-ui-builder: `CatalogScreenStructure`, `ScreenRootFrame`; compose-ai-tools: `ScreenGenerator`)
 
