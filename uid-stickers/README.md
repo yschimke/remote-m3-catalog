@@ -24,7 +24,7 @@ Opt-in, and nothing ships from it: with `-PuidStickers=true`, `:remote-catalog` 
 generated bodies and the shells beside the stickers they shadow, so one render draws both.
 
 ```sh
-scripts/agent-gradle.sh --exclusive -PuidStickers=true -PremoteSnapshot= \
+scripts/agent-gradle.sh --exclusive -PuidStickers=true \
   :remote-catalog:composePreviewRender
 python3 uid-stickers/compare-local.py
 ```

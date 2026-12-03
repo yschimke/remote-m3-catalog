@@ -10,10 +10,10 @@ import androidx.wear.compose.remote.material3.RemoteCardDefaults
 import androidx.wear.compose.remote.material3.RemoteTitleCard
 import ee.schimke.composeai.preview.OverrideVariant
 
-// THE SNAPSHOT LANE'S CARD STYLES — `Background Image` included, because the library grew it.
+// THE CARD STYLES — `Background Image` included, because the library grew it.
 //
-// The counterpart of this file under `src/released` stops at `Tonal | Outline`, because alpha10
-// publishes no painter parameter on any card. Since that release `RemoteCard` and `RemoteTitleCard`
+// alpha10 published no painter parameter on any card, so this sheet used to stop at
+// `Tonal | Outline`. Since then (shipped by alpha17) `RemoteCard` and `RemoteTitleCard`
 // have each gained a `containerPainter: RemotePainter` overload, `RemoteCardDefaults` has gained
 // the `containerPainter(RemoteImageBitmap, …)` factory and its `scrimBrush`, and
 // `cardWithContainerPainterColors()` is the colour set those overloads default to. That is the
@@ -50,7 +50,7 @@ import ee.schimke.composeai.preview.OverrideVariant
 // content no longer fits the container. Not adjusted from here — the padding is the library's
 // statement about the style, and substituting our own would hide the finding rather than report it.
 
-/** The kit's `Style` values this lane can draw. */
+/** The kit's `Style` values this sheet can draw. */
 internal val KitCardStyles = listOf("tonal", "outlined", "image")
 
 /**
@@ -59,8 +59,8 @@ internal val KitCardStyles = listOf("tonal", "outlined", "image")
  *
  * Cell names follow the Wear sibling's where it has one (`background-image`,
  * `with-subtitle-background-image`), so the compare page pairs them rather than setting two
- * spellings of one cell side by side. `Title Card 3` has no Wear counterpart — that sheet draws none
- * of that layout — so its name follows this sheet's own `title-and-subtitle` convention.
+ * spellings of one cell side by side. `Title Card 3` has no Wear counterpart — that sheet draws
+ * none of that layout — so its name follows this sheet's own `title-and-subtitle` convention.
  *
  * `Content type=Text` on all three, because that is the only content the kit crosses this style
  * with; there is no image-backed gallery cell to draw.
@@ -88,12 +88,11 @@ internal val KitCardStyles = listOf("tonal", "outlined", "image")
 annotation class RemoteCardBackgroundImageCells
 
 /**
- * `RemoteTitleCard` with the kit's `Style` axis resolved — the one call site both lanes share.
+ * `RemoteTitleCard` with the kit's `Style` axis resolved.
  *
  * The wrapper exists so the STYLE decides the call, not the caller: `image` is a DIFFERENT overload
- * taking a `containerPainter`, not an argument to the plain one, and that fork is the only thing
- * this lane's card story adds. Keeping it here leaves `TitleCardRemote` reading the same on both
- * lanes.
+ * taking a `containerPainter`, not an argument to the plain one, and keeping that fork here leaves
+ * `TitleCardRemote` reading the same for every style.
  *
  * The scrim is the library's own default — `containerPainter` applies `scrimBrush` unless told
  * otherwise, and the scrim is most of what the style IS on both platforms. Passing anything else

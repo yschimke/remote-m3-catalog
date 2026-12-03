@@ -5,7 +5,6 @@ package ee.schimke.wearm3catalog.remote
 import androidx.compose.remote.creation.compose.modifier.RemoteModifier
 import androidx.compose.remote.creation.compose.modifier.fillMaxSize
 import androidx.compose.remote.creation.compose.state.RemoteColor
-import androidx.compose.remote.creation.compose.state.asRdp
 import androidx.compose.remote.creation.compose.state.rb
 import androidx.compose.remote.creation.compose.state.rdp
 import androidx.compose.remote.creation.compose.state.rf
@@ -305,6 +304,6 @@ fun LevelRailRemote() = RemoteSticker {
         indicatorColor = RemoteMaterialTheme.colorScheme.secondaryDim,
         trackColor = RemoteMaterialTheme.colorScheme.surfaceContainer,
       ),
-    strokeWidth = LevelIndicatorDefaults.StrokeWidth.asRdp(),
+    strokeWidth = LevelIndicatorDefaults.StrokeWidth.value.rdp,
   )
 }

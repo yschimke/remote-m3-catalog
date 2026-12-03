@@ -74,11 +74,10 @@ node(s) from 1 file(s), no API calls` and need no `FIGMA_TOKEN`. Without it the 
 Figma API. The daily import keeps that cache current, so a local run is only as fresh as the last
 one — check the branch date before trusting a *pass*.
 
-**`scripts/design-map.sh` overwrites the committed map — with whichever lane the snapshot pin
-selects.** The committed `design-map.json` describes the **released** lane, and design-parity reads
-only that one path, so a projection made with the pin on (the default) is not the file CI checks.
-Restore it with `git checkout -- design-map.json design-map-variants.json` before committing, or
-regenerate it deliberately after discovering with `-PremoteSnapshot=`. `parity-local.sh`
+**`scripts/design-map.sh` overwrites the committed map.** design-parity reads only that one
+path, so restore it with `git checkout -- design-map.json design-map-variants.json` before
+committing unless you meant to regenerate it — and never regenerate it after a
+`-PremoteSnapshot=<id>` probe run. `parity-local.sh`
 copies both files aside before projecting and puts them back on exit — including on failure and on
 Ctrl-C, and by copy rather than `git checkout --`, so it cannot eat an edit you were making.
 

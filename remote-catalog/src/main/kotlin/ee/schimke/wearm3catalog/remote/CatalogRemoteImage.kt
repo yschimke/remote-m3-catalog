@@ -1,7 +1,6 @@
 package ee.schimke.wearm3catalog.remote
 
 import androidx.compose.remote.creation.compose.state.RemoteImageBitmap
-import androidx.compose.remote.creation.compose.state.rb
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.geometry.Offset
@@ -86,7 +85,7 @@ object CatalogRemoteImage {
           )
       }
     }
-    return image.rb
+    return RemoteImageBitmap(image)
   }
 
   /** `:catalog`'s `CatalogArtwork` stops, in its order. */
@@ -109,6 +108,6 @@ object CatalogRemoteImage {
           )
       }
     }
-    return image.rb
+    return RemoteImageBitmap(image)
   }
 }

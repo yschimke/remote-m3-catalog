@@ -58,27 +58,6 @@ const SHEETS = {
 };
 
 /**
- * The two mutually exclusive lanes `remote-catalog` builds against, and the file that picks one.
- *
- * `settings.gradle.kts` and `remote-catalog/build.gradle.kts` both resolve the lane the same way
- * and put exactly ONE of these source sets on the source path — never both, never neither. Walking
- * both here would name components that the sheet does not draw, which is precisely the skew that
- * made run #164 declare eleven snapshot-only cells with no sticker behind them.
- *
- * `-PremoteSnapshot=<id>` overrides the file for one Gradle invocation and is deliberately not
- * mirrored: this script is run by `component-map.yml` with no arguments, and the render it is a
- * record of went through the same reusable workflow with no way to pass one either. The pin file
- * is what both of them see.
- */
-const LANES = new Set(["released", "snapshot"]);
-const SNAPSHOT_PIN = ".github/ci/remote-snapshot-pin";
-
-function activeLane() {
-  const pin = fs.existsSync(SNAPSHOT_PIN) ? fs.readFileSync(SNAPSHOT_PIN, "utf8").trim() : "";
-  return pin ? "snapshot" : "released";
-}
-
-/**
  * Every `.kt` in a module's production source sets.
  *
  * DISCOVERED, NOT LISTED. `catalog` was a single `src/main/kotlin` until #437 made it one
@@ -92,23 +71,20 @@ function activeLane() {
  * job — a RECORD of what the sheets publish — where a scan that silently narrows is the bug, so
  * the two disagree on purpose.
  *
- * Two kinds of source set are filtered out rather than walked:
+ * One kind of source set is filtered out rather than walked:
  *
  *   - TESTS. Defensively: today `catalog/src/androidHostTest` and `remote-catalog/src/test` only
  *     MENTION `@CatalogComponent` (they parse it — see `CatalogInventoryTest`) and declare no id,
  *     so nothing of theirs would have been picked up anyway. A fixture that did declare one would
  *     put a component in the map that no sheet publishes.
- *   - THE LANE NOT IN USE, per [LANES] above.
  */
 function sources(module) {
   const src = path.join(module, "src");
-  const lane = activeLane();
   const roots = fs
     .readdirSync(src, { withFileTypes: true })
     .filter((entry) => entry.isDirectory())
     .map((entry) => entry.name)
     .filter((name) => !/test/i.test(name))
-    .filter((name) => !LANES.has(name) || name === lane)
     .map((name) => path.join(src, name, "kotlin"))
     .filter((root) => fs.existsSync(root))
     // Sorted, and so is each directory below, because two source sets can declare the same id and

@@ -112,10 +112,7 @@ jobs:
       # KDoc, which is the same rule the Wear sheet follows for a Wear Compose gap.
       #
       # Skip the run outright when nothing that feeds the comparison has moved.
-      # `.github/ci/remote-snapshot-pin` is in the list because of the snapshot switch below: the
-      # gate asks "did any input move"; the pin decides what this board is built from, so without it
-      # a bump would change the artifacts and the gate would still re-apply the cached verdict.
-      cache-paths: remote-catalog gradle build.gradle.kts settings.gradle.kts .github/ci/remote-snapshot-pin
+      cache-paths: remote-catalog gradle build.gradle.kts settings.gradle.kts
 
       force-refresh: ${{ github.event.schedule == '0 5 * * 1' }}
       design-parity-ref: ${{ inputs.design_parity_ref || '' }}
@@ -135,40 +132,12 @@ jobs:
       shards: 1
 
       # Projects the map into ./design-map.json, which is the only path the action reads (see
-      # scripts/design-map.sh). It is regenerated here on the snapshot lane and never committed back.
-      # ── THIS BOARD IS BUILT ON THE SNAPSHOT LANE ───────────────────────────────────────────
-      # Deliberate, and the one place in this repo where a published artifact is drawn with
-      # unreleased code. The Remote sheet reproduces a kit whose components `remote-material3` has
-      # only just started publishing — the selection rows arrived after 1.0.0-alpha10 — and a board
-      # that can only ever show the released line reports those kit sets as undrawn for as long as
-      # the release takes. Comparing what we CAN draw against the kit is the whole job of this
-      # board, so it is drawn against the line that can draw it.
+      # scripts/design-map.sh). It is regenerated here and never committed back.
       #
-      # WHAT IT COSTS, stated plainly: this board is no longer reproducible from the released
-      # artifacts alone. Rebuilding it needs the pinned snapshot below to still be downloadable
-      # from androidx.dev, and those builds are not kept forever.
-      #
-      # PINNED, never `latest`. A floating pin would redraw the board from different bytes several
-      # times a day with no commit to explain the change, and the parity verdict would move on its
-      # own — which is the property that makes a board worth reading. Bump the pin deliberately, in
-      # a commit, and read the visual diff: the same rule Compose and Horologist follow above.
-      #
-      # HOW, and why not `scripts/remote-snapshot-probe.py apply`. The probe's overlay rewrites the
-      # checkout's `libs.versions.toml` and adds its own repository block, and it also injects a
-      # four-density sweep that would quadruple every render on this board. None of that is needed
-      # now: `settings.gradle.kts` and `remote-catalog/build.gradle.kts` read
-      # `.github/ci/remote-snapshot-pin` themselves (AGENTS.md -> Dependencies), so the whole switch
-      # is that one file and every Gradle invocation in the job is on the lane it names — including
-      # the reusable workflow's own render step, which this file cannot pass arguments to and which
-      # runs BEFORE `design-map-command`. `test -s` is the fail-closed guard: an empty pin is the
-      # released lane everywhere, so without it this board could be built from a different lane than
-      # the sheet beside it.
-      #
-      # Glance Wear is NOT snapshotted (see remote-catalog/build.gradle.kts): its
-      # `WearWidgetPreview` is binary-incompatible with the pre-compiled wrapper the widget
-      # stickers render through, and holding it back is what keeps all three of them drawing.
+      # Drawn on the RELEASED alphas, like every other build in this repository: `remote-material3`
+      # alpha17 ships the selection rows, slider, stepper, edge button and linear progress this
+      # board used to need an androidx.dev snapshot pin for, so it is reproducible from Maven again.
       design-map-command: >
-        test -s .github/ci/remote-snapshot-pin &&
         ./gradlew :remote-catalog:composePreviewDiscover --stacktrace &&
         scripts/design-map.sh remote-catalog
 

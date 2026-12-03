@@ -33,7 +33,6 @@ import androidx.compose.remote.creation.compose.state.RemoteColor
 import androidx.compose.remote.creation.compose.state.RemoteFloat
 import androidx.compose.remote.creation.compose.state.RemoteString
 import androidx.compose.remote.creation.compose.state.animateRemoteFloat
-import androidx.compose.remote.creation.compose.state.asRdp
 import androidx.compose.remote.creation.compose.state.lerp
 import androidx.compose.remote.creation.compose.state.rb
 import androidx.compose.remote.creation.compose.state.rdp
@@ -2317,8 +2316,8 @@ fun CircularProgressRemote() = RemoteSticker {
   // because the kit publishes no wider one.
   val stroke =
     if (previewOverrideChoice("stroke", "medium", listOf("medium", "small")) == "small")
-      CircularProgressIndicatorDefaults.smallStrokeWidth.asRdp()
-    else CircularProgressIndicatorDefaults.largeStrokeWidth.asRdp()
+      CircularProgressIndicatorDefaults.smallStrokeWidth.value.rdp
+    else CircularProgressIndicatorDefaults.largeStrokeWidth.value.rdp
   // `fillMaxSize`, not a 72dp box. The kit publishes this as a *display* cell — a ring struck 2dp
   // inside the bezel of the whole round face — which is why the sticker is on the
   // [CatalogRemoteDisplay] frame at all, and why the Wear sibling draws it `fillMaxSize` too. At

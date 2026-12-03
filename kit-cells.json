@@ -105,13 +105,10 @@
       "published": 45,
       "sheets": {
         "remote-catalog": {
-          "drawn": 40,
+          "drawn": 43,
           "uncovered": [
             "Layout type=App Card, Style=Background Image, Content type=Text, Interactive=Yes",
-            "Layout type=Title Card + Icon, Style=Background Image, Content type=Text, Interactive=Yes",
-            "Layout type=Title Card 1, Style=Background Image, Content type=Text, Interactive=Yes",
-            "Layout type=Title Card 2, Style=Background Image, Content type=Text, Interactive=Yes",
-            "Layout type=Title Card 3, Style=Background Image, Content type=Text, Interactive=Yes"
+            "Layout type=Title Card + Icon, Style=Background Image, Content type=Text, Interactive=Yes"
           ]
         }
       }

@@ -35,24 +35,10 @@ composePreview {
   renderBeforeUnitTests.set(true)
 }
 
-// Read once, above the two places that consume it, so the lane cannot half-apply.
-//
-// Same resolution order as `settings.gradle.kts`, and it has to stay the same: the repository is
-// added there and the version substituted here, so a lane that resolved differently in the two
-// files would add the repository without selecting from it, or the reverse. See the comment there
-// for why the pin FILE and not just the property.
-val remoteSnapshotBuild: String?
-  get() {
-    // A PRESENT property wins outright, blank included — see the note in `settings.gradle.kts`.
-    val property = providers.gradleProperty("remoteSnapshot").orNull
-    if (property != null) return property.takeIf { it.isNotBlank() }
-    return rootProject
-      .file(".github/ci/remote-snapshot-pin")
-      .takeIf { it.isFile }
-      ?.readText()
-      ?.trim()
-      ?.takeIf { it.isNotBlank() }
-  }
+// The opt-in androidx.dev probe lane — see `settings.gradle.kts`, which adds the repository this
+// substitutes from. Absent or blank means the released alphas, which is every committed build.
+val remoteSnapshotBuild: String? =
+  providers.gradleProperty("remoteSnapshot").orNull?.takeIf { it.isNotBlank() }
 
 android {
   namespace = "ee.schimke.wearm3catalog.remote"
@@ -85,45 +71,8 @@ android {
   testOptions {
     unitTests {
       isIncludeAndroidResources = true
-
-      // WHICH LANE THE FIXTURES ARE READING. `RemoteRenderTest.knownDuplicate` and
-      // `StickerBakeCoverageTest.knownBlank` record what the LIBRARY collapses or refuses to draw,
-      // and both assert in the other direction too — an entry that no longer holds is a failure,
-      // because a gap closing in silence is the thing they exist to prevent. That is exactly
-      // right, and it means the lists are lane-dependent the moment a lane changes the library.
-      // Handing the tests the lane lets one list say "on the released alphas" and another "on the
-      // snapshot", instead of one list that is wrong on whichever lane is not running.
-      all {
-        it.systemProperty(
-          "wearm3.remoteLane",
-          if (remoteSnapshotBuild != null) "snapshot" else "released",
-        )
-      }
     }
   }
-
-  // ── The snapshot lane's second fence, and the source set it unlocks ─────────────────────────
-  // `settings.gradle.kts` adds the androidx.dev repository under `-PremoteSnapshot=<build id>`;
-  // this is what makes the module ASK it for anything. Both halves are needed and neither is
-  // sufficient alone, which is the point: the repository can only answer for the Remote groups, and
-  // the substitution below can only be applied to THIS module's configurations. `:catalog` is
-  // outside both, so no ordering of the two can move it off the pinned alphas.
-  //
-  // Every snapshot build publishes the same version string, `1.0.0-SNAPSHOT`, so the build id
-  // only picks the repository URL — see the `--refresh-dependencies` note in
-  // `.github/workflows/remote-snapshot-probe.yml` for why that matters when re-pointing.
-  //
-  // `src/released` and `src/snapshot` are the two LANES, and exactly one is ever on the source
-  // path. They are not "main plus extras": each holds the code that only compiles against its own
-  // artifact line, and where both lanes need a declaration they carry it under the SAME name with
-  // different bodies (`RemoteIconButtonPalette.kt`), so the pair reads as a diff rather than as a
-  // fork. A sticker that exists in only one lane — the selection rows, whose composable the
-  // released alphas do not publish — simply has no counterpart file.
-  sourceSets
-    .getByName("main")
-    .kotlin
-    .directories
-    .add(if (remoteSnapshotBuild != null) "src/snapshot/kotlin" else "src/released/kotlin")
 }
 
 // THE REMOTE TRIO MOVES TOGETHER. `wear-compose-remote` and `glance-wear` share the Remote

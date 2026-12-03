@@ -85,28 +85,11 @@ class RemoteRenderTest {
   }
 
   /**
-   * The three contained icon-button styles, and the one entry the SNAPSHOT lane does not need.
+   * The edge button and stepper collapses, both drawn since alpha17 shipped those components.
    *
-   * On the released alphas a disabled contained icon button draws no container: `iconButtonColors`
-   * hard-defaults `disabledContainerColor` to transparent rather than deriving it, so the whole
-   * disabled cell is a 38%-alpha glyph and nothing else — and `iconSizeFor` resolves
-   * `ExtraSmallButtonSize` and `SmallButtonSize` to the same glyph size, leaving one picture where
-   * the kit publishes two.
-   *
-   * The snapshot line publishes `filledIconButtonColors()`, `filledVariantIconButtonColors()` and
-   * `filledTonalIconButtonColors()`, which derive that container as `onSurface` at 12% — see
-   * `src/snapshot/kotlin/…/RemoteIconButtonPalette.kt`. The container is then drawn at the button's
-   * real size, so the two cells are two pictures again and the collapse is gone. Hence the branch:
-   * this is not an exemption being quieted, it is a library gap that one of the two lanes has.
-   *
-   * `outlined` is absent from both lanes and always was — that sticker draws its own border through
-   * `border`, so its disabled cells never collapsed.
-   */
-  /**
-   * The SNAPSHOT lane's own collapse, and the only component that has one: `EdgeButton`, which is
-   * published on that lane alone (`src/snapshot/kotlin/…/EdgeButtonPreviews.kt`) and so cannot be
-   * named unconditionally — a `knownDuplicate` key that matches no component fails the staleness
-   * assertion below, correctly.
+   * (The contained icon buttons used to collapse here too, when this sheet passed their colours
+   * through the generic `iconButtonColors()`, which hard-defaults a transparent disabled container.
+   * The named factories in `RemoteIconButtonPalette.kt` derive it, so that entry is gone.)
    *
    * `RemoteEdgeButtonDefaults` resolves all THREE filled styles' disabled colours to the same pair,
    * so `filled`, `filled-variant` and `tonal` are one picture once `enabled = false` however they
@@ -125,8 +108,6 @@ class RemoteRenderTest {
         "RemoteEdgeButtonDefaults resolves the filled, filled-variant and tonal disabled colours " +
           "to one pair, so all three styles draw one picture per Size x Type crossing once " +
           "enabled = false",
-      // SNAPSHOT-LANE ONLY, like its neighbour: `RemoteStepper` is absent from released alpha10.
-      //
       // The kit publishes `Button Fill` and `Disabled` as independent axes, so it draws four cells
       // over the pair. The library draws three pictures, and the reason is the COLOUR SET's shape
       // rather than anything about how a disabled stepper looks: `buttonContainerColor` sets the
@@ -166,19 +147,6 @@ class RemoteRenderTest {
         "alpha16's RemoteCircularProgressIndicator coerces progress into 0..1, so overflow " +
           "(1.4) draws complete (1.0), at the default and the small stroke"
     }
-
-  private val CONTAINED_ICON_BUTTONS_COLLAPSE_WHEN_DISABLED: Map<String, String> =
-    mapOf(
-      "FilledRemoteIconButton" to
-        "a disabled RemoteIconButton loses its glyph, so ExtraSmallButtonSize and SmallButtonSize " +
-          "leave one frame",
-      "FilledVariantRemoteIconButton" to
-        "a disabled RemoteIconButton loses its glyph, so ExtraSmallButtonSize and SmallButtonSize " +
-          "leave one frame",
-      "TonalRemoteIconButton" to
-        "a disabled RemoteIconButton loses its glyph, so ExtraSmallButtonSize and SmallButtonSize " +
-          "leave one frame",
-    )
 
   /**
    * The pairs that are **expected** to render identically, each one a state the LIBRARY collapses
@@ -251,10 +219,7 @@ class RemoteRenderTest {
         "RemoteTitleCard cannot put the timestamp under the subtitle, so Title Card 3 differs " +
           "from Title Card 2 only by its missing body — and an image or gallery cell has no body " +
           "to miss. Exactly six pairs, held by expectedCollapses",
-    ) +
-      CIRCULAR_PROGRESS_OVERFLOW_COERCED +
-      if (onSnapshotLane) EDGE_BUTTON_FILLED_STYLES_COLLAPSE_WHEN_DISABLED
-      else CONTAINED_ICON_BUTTONS_COLLAPSE_WHEN_DISABLED
+    ) + CIRCULAR_PROGRESS_OVERFLOW_COERCED + EDGE_BUTTON_FILLED_STYLES_COLLAPSE_WHEN_DISABLED
 
   /**
    * How many pairs a [knownDuplicate] component is allowed to collapse into.
@@ -289,7 +254,7 @@ class RemoteRenderTest {
   private val expectedCollapses: Map<String, Int> =
     mapOf("TitleCardRemote" to 6) +
       CIRCULAR_PROGRESS_OVERFLOW_COERCED.mapValues { 2 } +
-      if (onSnapshotLane) mapOf("ValueStepperRemote" to 2) else emptyMap()
+      mapOf("ValueStepperRemote" to 2)
 
   /**
    * Deliberately compares only renders of the SAME component. Two different components may

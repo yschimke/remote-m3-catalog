@@ -15,8 +15,8 @@ root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 runner=("$root/scripts/agent-gradle.sh")
 if [[ ${CI:-false} == true ]]; then runner=("$root/gradlew"); fi
 # Production discovery is the pair's inventory; the released lane, as the committed designs are.
-"${runner[@]}" -p "$root" -PremoteSnapshot= :remote-catalog:composePreviewDiscover "$@"
-"${runner[@]}" -p "$root" -PremoteSnapshot= -PtypedRemoteCatalog=true \
+"${runner[@]}" -p "$root" :remote-catalog:composePreviewDiscover "$@"
+"${runner[@]}" -p "$root" -PtypedRemoteCatalog=true \
   :catalog-typed-adapters:test :catalog-typed-adapters:generateTypedPilot \
   :catalog-typed-adapters:ktfmtCheck "$@"
 

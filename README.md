@@ -99,12 +99,9 @@ because a design file did.
 
 ### Two lanes
 
-The published sheet and its parity board are drawn on an androidx.dev **snapshot** of the Remote
-libraries, pinned to one build id in
-[`.github/ci/remote-snapshot-pin`](.github/ci/README-remote-snapshot-pin.md), because the kit's newer
-components land in `remote-material3` snapshots long before an alpha. The build itself, and every
-committed record, stays on the **released** alphas: discover with `-PremoteSnapshot=` before
-regenerating anything. `remote-snapshot-probe.yml` watches the newest snapshot weekly. The rules are
+The build, the published sheet, its parity board and every committed record are all on the
+**released** Remote alphas. `remote-snapshot-probe.yml` watches the newest androidx.dev snapshot
+weekly (`-PremoteSnapshot=<build id>` opts one invocation into it). The rules are
 in [`AGENTS.md` → Dependencies](AGENTS.md#dependencies).
 
 See [`AGENTS.md`](AGENTS.md) for the conventions any addition has to hold.
@@ -168,7 +165,7 @@ contract; renderer and saved-design compatibility remain cutover gates.
 
 ```sh
 ./gradlew :remote-catalog:assembleDebug                                      # compile
-./gradlew :remote-catalog:composePreviewDiscover -PremoteSnapshot=           # discover, released lane
+./gradlew :remote-catalog:composePreviewDiscover                              # discover
 ./gradlew test                                                               # inventory invariants
 ./gradlew ktfmtFormat                                                        # format
 ```
@@ -229,7 +226,7 @@ access to the output repository) and `FIGMA_TOKEN`.
 | --- | --- |
 | [`ci.yml`](.github/workflows/ci.yml) | compile, preview discovery on the released lane, the committed-record checks, the cross-repo pairing gate, unit tests, `ktfmtCheck`, and the build-free catalog-spec pre-flight |
 | [`compose-preview.yml`](.github/workflows/compose-preview.yml) | renders the previews and posts a before/after visual diff on every PR ([`compose-preview-publish.yml`](.github/workflows/compose-preview-publish.yml) publishes the baselines) |
-| [`design-artifacts.yml`](.github/workflows/design-artifacts.yml) | renders and publishes the `remote-m3` bundle to `design-artifacts/remote-m3`, on the snapshot lane |
+| [`design-artifacts.yml`](.github/workflows/design-artifacts.yml) | renders and publishes the `remote-m3` bundle to `design-artifacts/remote-m3` |
 | [`design-parity.yml`](.github/workflows/design-parity.yml) | compares the render against the Figma kit and publishes the board to `design-parity/remote-m3` |
 | [`design-parity-import.yml`](.github/workflows/design-parity-import.yml) | owns the Figma traffic: refreshes the reference cache on `design-parity/reference` daily |
 | [`parity-issues.yml`](.github/workflows/parity-issues.yml) | publishes the sheet's open parity issues, read from this repository and from yschimke/wear-m3-catalog (pre-split issues stayed there) |

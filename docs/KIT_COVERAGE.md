@@ -22,18 +22,18 @@ claimed, which reads as a shortfall it does not have.
 
 | | published cells | `remote-m3` |
 | --- | ---: | ---: |
-| **The 16 claimed sets** | **406** | **307** (75.6%) |
-| All 16 sets | 406 | 307 (75.6%) |
+| **The 16 claimed sets** | **406** | **310** (76.4%) |
+| All 16 sets | 406 | 310 (76.4%) |
 
-Inside the claimed sets **99 cells, in 5 set(s)**, are not drawn. Each one
+Inside the claimed sets **96 cells, in 5 set(s)**, are not drawn. Each one
 carries its reason on the set's `kit-sets.json` row (`KitCellCoverageTest` holds it there).
 
 | set | published | drawn | short |
 | --- | ---: | ---: | ---: |
 | `Progress-Indicator` | 90 | 12 | 78 |
 | `Button-Compact` | 40 | 30 | 10 |
-| `Card` | 45 | 40 | 5 |
 | `Level-Indicator-RSB` | 6 | 2 | 4 |
+| `Card` | 45 | 43 | 2 |
 | `Text-ListHeader` | 4 | 2 | 2 |
 
 ### Every set
@@ -45,7 +45,7 @@ failing to close. The kit page each set sits on is linked, so a set can be opene
 | --- | --- | --- | ---: | ---: |
 | `Progress-Indicator` | Progress Indicators | [`41424:58385`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=41424-58385) | 90 | 12 (13.3%) |
 | `Button` | Buttons | [`35239:93088`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=35239-93088) | 50 | 50 (100.0%) |
-| `Card` | Cards | [`38437:5746`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=38437-5746) | 45 | 40 (88.9%) |
+| `Card` | Cards | [`38437:5746`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=38437-5746) | 45 | 43 (95.6%) |
 | `Button-Compact` | Buttons | [`35276:87971`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=35276-87971) | 40 | 30 (75.0%) |
 | `Icon-Button` | Buttons | [`34732:102972`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=34732-102972) | 40 | 40 (100.0%) |
 | `Shapes` | Shapes | [`42284:176650`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=42284-176650) | 35 | 35 (100.0%) |
@@ -63,22 +63,22 @@ failing to close. The kit page each set sits on is linked, so a set can be opene
 ## Page grids
 
 The kit's own pages, imported whole: **22 pages, 1845 nodes**, of which
-**307 (16.6%)** carry a code handle naming a preview in this
+**317 (17.2%)** carry a code handle naming a preview in this
 repository. A page node is a frame the kit draws — a grid cell, a spec callout, a documentation
 sticker — so most of them are never anyone's component and the total is not a target.
 
 | page | nodes | linked | | |
 | --- | ---: | ---: | --- | --- |
 | `icons` | 500 | 0 (0.0%) | [`36185:74268`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=36185-74268) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/icons.svg) |
-| `buttons` | 325 | 172 (52.9%) | [`71471:6503`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71471-6503) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/buttons.svg) |
-| `progress-indicators` | 286 | 12 (4.2%) | [`71496:30368`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-30368) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/progress-indicators.svg) |
+| `buttons` | 325 | 175 (53.8%) | [`71471:6503`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71471-6503) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/buttons.svg) |
+| `progress-indicators` | 286 | 13 (4.5%) | [`71496:30368`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-30368) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/progress-indicators.svg) |
 | `tokens` | 96 | 0 (0.0%) | [`53490:27626`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=53490-27626) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/tokens.svg) |
 | `styles` | 96 | 0 (0.0%) | [`36117:66308`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=36117-66308) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/styles.svg) |
-| `edge-hugging-buttons` | 66 | 0 (0.0%) | [`71595:131617`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71595-131617) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/edge-hugging-buttons.svg) |
+| `edge-hugging-buttons` | 66 | 1 (1.5%) | [`71595:131617`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71595-131617) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/edge-hugging-buttons.svg) |
 | `meta-components` | 61 | 0 (0.0%) | [`36478:60203`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=36478-60203) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/meta-components.svg) |
-| `sliders` | 56 | 0 (0.0%) | [`71496:17422`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-17422) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/sliders.svg) |
+| `sliders` | 56 | 1 (1.8%) | [`71496:17422`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-17422) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/sliders.svg) |
 | `media-controls` | 51 | 0 (0.0%) | [`71575:18143`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71575-18143) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/media-controls.svg) |
-| `cards` | 50 | 40 (80.0%) | [`71496:10917`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-10917) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/cards.svg) |
+| `cards` | 50 | 43 (86.0%) | [`71496:10917`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-10917) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/cards.svg) |
 | `dialogs` | 45 | 0 (0.0%) | [`71496:31986`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-31986) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/dialogs.svg) |
 | `pickers` | 44 | 0 (0.0%) | [`71496:31185`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-31185) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/pickers.svg) |
 | `page-indicators` | 40 | 30 (75.0%) | [`71496:27531`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-27531) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/page-indicators.svg) |
@@ -87,7 +87,7 @@ sticker — so most of them are never anyone's component and the total is not a 
 | `swipe-to-reveal` | 21 | 0 (0.0%) | [`71496:32052`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-32052) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/swipe-to-reveal.svg) |
 | `position-indicators` | 17 | 9 (52.9%) | [`71496:29995`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-29995) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/position-indicators.svg) |
 | `confirmation-overlays` | 15 | 0 (0.0%) | [`71496:32292`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-32292) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/confirmation-overlays.svg) |
-| `steppers` | 10 | 0 (0.0%) | [`71496:31540`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-31540) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/steppers.svg) |
+| `steppers` | 10 | 1 (10.0%) | [`71496:31540`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71496-31540) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/steppers.svg) |
 | `avatars` | 7 | 0 (0.0%) | [`36560:102457`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=36560-102457) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/avatars.svg) |
 | `get-started` | 0 | 0 (—) | [`39770:59912`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=39770-59912) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/get-started.svg) |
 | `contents` | 0 | 0 (—) | [`71403:129015`](https://www.figma.com/design/B24oss2tTeXAFykyeyusz0/?node-id=71403-129015) | [grid](https://github.com/yschimke/remote-m3-catalog/blob/main/design/pages/contents.svg) |

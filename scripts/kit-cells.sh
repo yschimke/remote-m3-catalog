@@ -3,9 +3,9 @@
 #
 #   scripts/kit-cells.sh [--check]
 #
-# Needs the discovered preview manifest, on the RELEASED lane (the record CI reconciles describes it):
+# Needs the discovered preview manifest:
 #
-#   ./gradlew :remote-catalog:composePreviewDiscover -PremoteSnapshot=
+#   ./gradlew :remote-catalog:composePreviewDiscover
 #
 # The numerator is the module's RESOLVED design map, projected here through the same pinned
 # upstream steps `scripts/design-map.sh` uses — into a temp dir, so the committed map is left

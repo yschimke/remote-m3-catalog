@@ -7247,7 +7247,10 @@
           "depth": 2,
           "type": "COMPONENT",
           "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85629",
-          "link": "unlinked"
+          "link": "manifest",
+          "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#SwitchRowRemote",
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320",
+          "confidence": "high"
         },
         {
           "nodeId": "35326:85642",
@@ -7255,7 +7258,10 @@
           "depth": 2,
           "type": "COMPONENT",
           "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85642",
-          "link": "unlinked"
+          "link": "manifest",
+          "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#CheckboxRowRemote",
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320",
+          "confidence": "high"
         },
         {
           "nodeId": "35326:85655",
@@ -7263,7 +7269,10 @@
           "depth": 2,
           "type": "COMPONENT",
           "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85655",
-          "link": "unlinked"
+          "link": "manifest",
+          "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#RadioRowRemote",
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320",
+          "confidence": "high"
         },
         {
           "nodeId": "46818:57506",
@@ -9389,7 +9398,10 @@
           "depth": 2,
           "type": "COMPONENT",
           "ref": "figma:B24oss2tTeXAFykyeyusz0/38437:5776",
-          "link": "unlinked"
+          "link": "manifest",
+          "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/CatalogPreviews.kt#TitleCardRemote",
+          "previewId": "ee.schimke.wearm3catalog.remote.CatalogPreviewsKt.TitleCardRemote_width=227dp,height=200dp,dpi=320_VARIANT_background-image",
+          "confidence": "high"
         },
         {
           "nodeId": "39662:45964",
@@ -9397,7 +9409,10 @@
           "depth": 2,
           "type": "COMPONENT",
           "ref": "figma:B24oss2tTeXAFykyeyusz0/39662:45964",
-          "link": "unlinked"
+          "link": "manifest",
+          "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/CatalogPreviews.kt#TitleCardRemote",
+          "previewId": "ee.schimke.wearm3catalog.remote.CatalogPreviewsKt.TitleCardRemote_width=227dp,height=200dp,dpi=320_VARIANT_with-subtitle-background-image",
+          "confidence": "high"
         },
         {
           "nodeId": "39649:36537",
@@ -9405,7 +9420,10 @@
           "depth": 2,
           "type": "COMPONENT",
           "ref": "figma:B24oss2tTeXAFykyeyusz0/39649:36537",
-          "link": "unlinked"
+          "link": "manifest",
+          "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/CatalogPreviews.kt#TitleCardRemote",
+          "previewId": "ee.schimke.wearm3catalog.remote.CatalogPreviewsKt.TitleCardRemote_width=227dp,height=200dp,dpi=320_VARIANT_title-and-subtitle-background-image",
+          "confidence": "high"
         },
         {
           "nodeId": "38437:5728",
@@ -10347,7 +10365,10 @@
           "depth": 2,
           "type": "COMPONENT",
           "ref": "figma:B24oss2tTeXAFykyeyusz0/36601:6587",
-          "link": "unlinked"
+          "link": "manifest",
+          "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/EdgeButtonPreviews.kt#EdgeButtonRemote",
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320",
+          "confidence": "high"
         },
         {
           "nodeId": "36604:6593",
@@ -14072,7 +14093,10 @@
           "depth": 2,
           "type": "COMPONENT",
           "ref": "figma:B24oss2tTeXAFykyeyusz0/45011:259221",
-          "link": "unlinked"
+          "link": "manifest",
+          "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/LinearProgressPreviews.kt#LinearProgressRemote",
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320",
+          "confidence": "high"
         },
         {
           "nodeId": "45096:30171",
@@ -14247,7 +14271,10 @@
           "depth": 2,
           "type": "COMPONENT",
           "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37256",
-          "link": "unlinked"
+          "link": "manifest",
+          "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SliderPreviews.kt#ValueSliderRemote",
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320",
+          "confidence": "high"
         },
         {
           "nodeId": "43711:37547",
@@ -14662,7 +14689,10 @@
           "depth": 2,
           "type": "COMPONENT",
           "ref": "figma:B24oss2tTeXAFykyeyusz0/45007:258717",
-          "link": "unlinked"
+          "link": "manifest",
+          "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/StepperPreviews.kt#ValueStepperRemote",
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320",
+          "confidence": "high"
         },
         {
           "nodeId": "44998:9084",
