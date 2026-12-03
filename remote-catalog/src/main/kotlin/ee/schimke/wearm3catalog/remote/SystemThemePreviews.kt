@@ -70,7 +70,7 @@ private fun systemThemeColor(
     (creationState as RemoteComposeCreationState)
       .document
       .addThemedColor(Rc.AndroidColors.GROUP, lightResource, darkResource, lightArgb, darkArgb)
-      .toInt()
+      .id
   }
 }
 

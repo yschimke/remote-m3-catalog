@@ -227,8 +227,9 @@ private fun CenteredWidgetContent(content: @Composable @RemoteComposable () -> U
     RemoteBox(
       modifier = RemoteModifier.fillMaxSize(),
       contentAlignment = RemoteAlignment.Center,
-      content = content,
-    )
+    ) {
+      content()
+    }
   }
 }
 

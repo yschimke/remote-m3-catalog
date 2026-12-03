@@ -2,9 +2,9 @@
 
 package ee.schimke.remotewidgets
 
+import androidx.compose.remote.creation.compose.layout.RemoteAllStatesLayout
 import androidx.compose.remote.creation.compose.layout.RemoteBox
 import androidx.compose.remote.creation.compose.layout.RemoteComposable
-import androidx.compose.remote.creation.compose.layout.RemoteStateLayout
 import androidx.compose.remote.creation.compose.modifier.RemoteModifier
 import androidx.compose.remote.creation.compose.modifier.fillMaxSize
 import androidx.compose.remote.creation.compose.state.RemoteConfiguration
@@ -92,9 +92,9 @@ fun AdaptiveWidget(
     return
   }
   val ordered = smallestFirst(sizes)
-  RemoteStateLayout(
+  RemoteAllStatesLayout(
     currentState = breakpointIndex(ordered).toRemoteInt(),
-    states = *ordered.indices.toList().toIntArray(),
+    stateCount = ordered.size,
     modifier = modifier.fillMaxSize(),
   ) { index ->
     CompositionLocalProvider(LocalWidgetSize provides ordered[index]) { content() }
