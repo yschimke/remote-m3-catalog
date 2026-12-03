@@ -115,7 +115,7 @@ class RealRemoteExportTest {
     assertEquals(
       notWritten("hello-text", "text", "color", "fontSize") +
         ("node `hello-text` aligns itself, which `Modifier.align` supplies from a box's scope; " +
-          "this node sits at the root, which has no receiver") +
+          "this node sits in a `${RealRemoteRecords.LAYOUT}.RemoteBoxScope` slot") +
         "no component `remote-m3/widget-container-small` in this catalog",
       refused("hello-widget.json"),
     )
