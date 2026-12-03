@@ -74,8 +74,9 @@ fun WidgetSurface(
   RemoteBox(
     modifier.fillMaxSize().background(color.rc).padding(12.rdp),
     contentAlignment = contentAlignment,
-    content = content,
-  )
+  ) {
+    content()
+  }
 }
 
 /** A widget's headline: one line, 20sp medium, on the surface colour. */

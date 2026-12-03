@@ -41,6 +41,22 @@ internal typealias CatalogAction = RemoteAction
 internal fun catalogOverridableRemoteColor(name: String, defaultValue: Color): RemoteColor =
   rememberOverridableRemoteColor(name, defaultValue)
 
+/**
+ * Adds a themed colour entry to the document and returns its integer id. `compose-remote` alpha25
+ * returns `RemoteColorId`, whereas the older pinned snapshot still returns `Short`.
+ */
+internal fun addSystemThemeColorId(
+  creationState: androidx.compose.remote.creation.compose.capture.RemoteComposeCreationState,
+  group: String,
+  lightResource: Short,
+  darkResource: Short,
+  lightArgb: Int,
+  darkArgb: Int,
+): Int =
+  creationState.document
+    .addThemedColor(group, lightResource, darkResource, lightArgb, darkArgb)
+    .id
+
 private fun stroke(width: RemoteDp?, color: RemoteColor?): RemoteBorderStroke? =
   if (width == null || color == null) null else RemoteBorderStroke(width, color)
 

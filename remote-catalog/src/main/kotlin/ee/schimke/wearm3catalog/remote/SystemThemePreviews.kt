@@ -67,10 +67,14 @@ private fun systemThemeColor(
   return RemoteColor(
     RemoteConstantCacheKey("SystemTheme:$lightResource/$darkResource:$lightArgb/$darkArgb"),
   ) { creationState ->
-    (creationState as RemoteComposeCreationState)
-      .document
-      .addThemedColor(Rc.AndroidColors.GROUP, lightResource, darkResource, lightArgb, darkArgb)
-      .toInt()
+    addSystemThemeColorId(
+      creationState = creationState as RemoteComposeCreationState,
+      group = Rc.AndroidColors.GROUP,
+      lightResource = lightResource,
+      darkResource = darkResource,
+      lightArgb = lightArgb,
+      darkArgb = darkArgb,
+    )
   }
 }
 
