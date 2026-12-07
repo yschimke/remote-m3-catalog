@@ -80,9 +80,9 @@ jobs:
           repository: yschimke/wear-m3-catalog
           path: .wear-m3-catalog
           persist-credentials: false
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
-          node-version: 26.13.1
+          node-version: 26.14.0
 
       # No Gradle and no `node_modules`: the script reads the Kotlin sources with `node:fs` and
       # fetches two `catalog.json` files. That is the whole of it.
