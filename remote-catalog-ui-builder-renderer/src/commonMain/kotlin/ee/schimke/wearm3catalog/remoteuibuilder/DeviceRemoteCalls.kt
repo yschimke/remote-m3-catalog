@@ -6,13 +6,14 @@ import ee.schimke.composeai.rccreation.compose.modifier.basicMarquee
 import ee.schimke.composeai.rccreation.compose.modifier.clearAndSetSemantics
 import ee.schimke.composeai.rccreation.compose.modifier.contentDescription
 import ee.schimke.composeai.rccreation.compose.modifier.defaultMinSize
-import ee.schimke.composeai.rccreation.compose.modifier.enabled
 import ee.schimke.composeai.rccreation.compose.modifier.graphicsLayer
+import ee.schimke.composeai.rccreation.compose.modifier.isEnabled
 import ee.schimke.composeai.rccreation.compose.modifier.role
 import ee.schimke.composeai.rccreation.compose.modifier.semantics
 import ee.schimke.composeai.rccreation.compose.modifier.stateDescription
 import ee.schimke.composeai.rccreation.compose.modifier.visibility
 import ee.schimke.composeai.rccreation.compose.state.asRemoteDp
+import ee.schimke.composeai.rccreation.compose.state.rb
 import ee.schimke.composeai.rccreation.compose.state.rf
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
@@ -73,7 +74,7 @@ internal fun RemoteModifier.remoteCall(
           description?.let { contentDescription = it }
           state?.let { stateDescription = it }
           chosen?.let { role = it }
-          isEnabled?.let { enabled = it }
+          isEnabled?.let { this.isEnabled = it.rb }
         }
       if (literal("clear")?.booleanOrNull == true) clearAndSetSemantics(apply)
       else semantics(literal("mergeDescendants")?.booleanOrNull == true, apply)

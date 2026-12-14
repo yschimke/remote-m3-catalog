@@ -1,5 +1,7 @@
 [versions]
-kotlin = "2.4.21"
+# On 2.5 because rc-players 4.11.0+ publishes Wasm klibs at ABI 2.5.0, which a 2.4 compiler
+# can't read (`Incompatible ABI version 2.5.0` and then `Missing stdlib class` in the Wasm compile).
+kotlin = "2.5.0"
 ktfmt = "0.29.0"
 ktfmt-cli = "0.64"
 agp = "9.5.3"
@@ -109,12 +111,15 @@ compose-material3 = "1.5.0-rc01"
 # does not exist. The release's own `verify-maven-readiness` job checks that the CLI shipped at a
 # tag asks Gradle for a plugin version that IS on Central, which is why the action at v2.2.1 is
 # correct beside a plugin at 2.2.0.
-composePreviewContracts = "3.48.0"
+composePreviewContracts = "3.49.1"
 # The release BOM advances even when the plugin is unchanged. Never share these refs:
 # BOM 2.67.0 names compose-preview-plugin 2.66.0; a marker at 2.67.0 does not exist.
-composeAiTools = "2.109.0"
-composePreviewPlugin = "2.108.0"
+composeAiTools = "2.112.0"
+composePreviewPlugin = "2.112.0"
 composePreviewCore = "2.105.0"
+# remotecompose-json moves on its own: 2.111.0 adds the `colorTween` operation the switch recipe in
+# ui-builder.policy.json writes (compose-ai-tools#6885). Its siblings were not republished at 2.111.0.
+composePreviewRemoteJson = "2.111.0"
 composePreviewDaemon = "3.30.2"
 # compose-preview-daemon's release guard publishes each module only when it changed, so ITS OWN
 # artifacts move on independent lines too: 3.9.x shipped `data-remotecompose-connector` (and the
@@ -129,7 +134,7 @@ composePreviewDaemonAnnotations = "3.30.2"
 # different repository from the compose-ai-tools artifacts above and versioned by it. Test-only:
 # `:remote-catalog` uses it to prove a widget design still generates the Kotlin checked in beside
 # it, and the compiler proves that Kotlin still builds against this module's own classpath.
-composePreviewServer = "3.162.0"
+composePreviewServer = "3.166.0"
 
 # Synthetic source-composite coordinates for :remote-catalog-ui-builder-renderer. There are deliberately
 # no Maven artifacts at these names: settings.gradle.kts substitutes both from the checkout named
@@ -157,7 +162,9 @@ uiBuilderSource = "3.69.0"
 # docs/MIGRATING_CREATION.md there) and reshaped `RcPlayer`, which connector 3.28.0 links against
 # (`composePreviewDaemon` above). 3.7.0 is the first with `rc-creation-wear-material3`, the Wear
 # Remote Material 3 the JVM and Wasm modules record with now that `vendor/` is gone.
-rcPlayers = "4.1.0"
+# 4.13.3 stops a running bounds animation restarting on every approach measure (rc-players#1165);
+# before it `CmpAndroidPlayerTrialTest` looped forever under the paused test clock.
+rcPlayers = "4.13.3"
 
 # materialkolor — the dynamic-colour engine Confetti Wear builds its conference palettes with. The
 # declared themes in `CatalogThemes.kt` reproduce them by running the same seed through the same
@@ -296,7 +303,7 @@ composeai-wear-preview-runtime = { module = "ee.schimke.composeai:wear-preview-r
 # match the CLI the delivery workflow runs, which `cli-version: catalog` resolves from
 # `composePreviewPlugin`, so a skew between them would mean this module gating the sheet's export
 # with a different projector than the one that produces it.
-composeai-remotecompose-json = { module = "ee.schimke.composeai:remotecompose-json", version.ref = "composePreviewCore" }
+composeai-remotecompose-json = { module = "ee.schimke.composeai:remotecompose-json", version.ref = "composePreviewRemoteJson" }
 composeai-rc-players-bom = { module = "ee.schimke.composeai:rc-players-bom", version.ref = "rcPlayers" }
 composeai-rc-player-compose = { module = "ee.schimke.composeai:rc-player-compose" }
 composeai-rc-player-embedded = { module = "ee.schimke.composeai:rc-player-embedded" }

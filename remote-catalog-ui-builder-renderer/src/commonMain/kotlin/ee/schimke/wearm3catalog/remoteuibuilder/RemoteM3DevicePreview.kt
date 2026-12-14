@@ -17,6 +17,7 @@ import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.sp
 import ee.schimke.composeai.rccreation.compose.capture.toRemoteImageVector
 import ee.schimke.composeai.rccreation.compose.layout.RemoteAlignment
+import ee.schimke.composeai.rccreation.compose.layout.RemoteAllStatesLayout
 import ee.schimke.composeai.rccreation.compose.layout.RemoteArrangement
 import ee.schimke.composeai.rccreation.compose.layout.RemoteBox
 import ee.schimke.composeai.rccreation.compose.layout.RemoteCollapsibleColumn
@@ -31,7 +32,6 @@ import ee.schimke.composeai.rccreation.compose.layout.RemoteFlowRow
 import ee.schimke.composeai.rccreation.compose.layout.RemoteImage
 import ee.schimke.composeai.rccreation.compose.layout.RemoteRow
 import ee.schimke.composeai.rccreation.compose.layout.RemoteRowScope
-import ee.schimke.composeai.rccreation.compose.layout.RemoteStateLayout
 import ee.schimke.composeai.rccreation.compose.modifier.RemoteModifier
 import ee.schimke.composeai.rccreation.compose.modifier.alpha
 import ee.schimke.composeai.rccreation.compose.modifier.background
@@ -266,7 +266,7 @@ internal class RemoteDocumentTree(
     // Follow the variable itself, so a click or toggle that sets it switches the branch.
     val current = selection?.let(::liveBranch) ?: initial
     RemoteBox(modifier = modifier, contentAlignment = node.boxAlignment()) {
-      RemoteStateLayout(current, *IntArray(branches.size) { it }) { branch ->
+      RemoteAllStatesLayout(current, branches.size) { branch ->
         RemoteBox { branches.getOrNull(branch)?.let(children::get)?.let { RenderNode(it) } }
       }
     }
@@ -516,17 +516,27 @@ internal class RemoteDocumentTree(
       "layout/fit-box" ->
         RemoteFitBox(
           modifier = modifier,
-          horizontalAlignment =
-            when (node.string("horizontalAlignment")) {
-              "start" -> RemoteAlignment.Start
-              "end" -> RemoteAlignment.End
-              else -> RemoteAlignment.CenterHorizontally
-            },
-          verticalArrangement =
+          // rc-creation 4.11 folds the two axes into one `contentAlignment`.
+          contentAlignment =
             when (node.string("verticalArrangement")) {
-              "top" -> RemoteArrangement.Top
-              "bottom" -> RemoteArrangement.Bottom
-              else -> RemoteArrangement.Center
+              "top" ->
+                when (node.string("horizontalAlignment")) {
+                  "start" -> RemoteAlignment.TopStart
+                  "end" -> RemoteAlignment.TopEnd
+                  else -> RemoteAlignment.TopCenter
+                }
+              "bottom" ->
+                when (node.string("horizontalAlignment")) {
+                  "start" -> RemoteAlignment.BottomStart
+                  "end" -> RemoteAlignment.BottomEnd
+                  else -> RemoteAlignment.BottomCenter
+                }
+              else ->
+                when (node.string("horizontalAlignment")) {
+                  "start" -> RemoteAlignment.CenterStart
+                  "end" -> RemoteAlignment.CenterEnd
+                  else -> RemoteAlignment.Center
+                }
             },
         ) {
           entry.slot("children").forEach { RenderNode(it) }
