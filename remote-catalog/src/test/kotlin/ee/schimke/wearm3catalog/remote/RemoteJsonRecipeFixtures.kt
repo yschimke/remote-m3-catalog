@@ -1,14 +1,8 @@
 package ee.schimke.wearm3catalog.remote
 
-import ee.schimke.composeai.uibuilder.REMOTE_JSON_RECIPES_FIXTURE
 import ee.schimke.composeai.uibuilder.export.UiBuilderDocument
 import ee.schimke.composeai.uibuilder.export.UiBuilderNode
 import kotlinx.serialization.json.*
-
-/** A copy of the recipe book remote-m3-catalog publishes; see the fixture's `${'$'}comment`. */
-internal val remoteJsonRecipesFixture: RemoteJsonRecipeBook by lazy {
-  RemoteJsonRecipeBook.parse(REMOTE_JSON_RECIPES_FIXTURE)
-}
 
 private fun literal(type: String, value: JsonPrimitive) = buildJsonObject {
   put("type", type)
