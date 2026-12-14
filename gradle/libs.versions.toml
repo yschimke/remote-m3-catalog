@@ -109,11 +109,11 @@ compose-material3 = "1.5.0-rc01"
 # does not exist. The release's own `verify-maven-readiness` job checks that the CLI shipped at a
 # tag asks Gradle for a plugin version that IS on Central, which is why the action at v2.2.1 is
 # correct beside a plugin at 2.2.0.
-composePreviewContracts = "3.49.0"
+composePreviewContracts = "3.49.1"
 # The release BOM advances even when the plugin is unchanged. Never share these refs:
 # BOM 2.67.0 names compose-preview-plugin 2.66.0; a marker at 2.67.0 does not exist.
-composeAiTools = "2.109.0"
-composePreviewPlugin = "2.108.0"
+composeAiTools = "2.112.0"
+composePreviewPlugin = "2.112.0"
 composePreviewCore = "2.105.0"
 # remotecompose-json moves on its own: 2.111.0 adds the `colorTween` operation the switch recipe in
 # ui-builder.policy.json writes (compose-ai-tools#6885). Its siblings were not republished at 2.111.0.
