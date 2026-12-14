@@ -245,7 +245,7 @@ internal fun policyRemoteJson(): JsonElement = buildJsonObject {
                   put("default", JsonPrimitive("bodyLarge"))
                 },
               )
-              put("fontFamily", JsonPrimitive("default"))
+              put("fontFamily", JsonPrimitive("google:Roboto Flex"))
               put(
                 "fontAxis",
                 JsonArray(
