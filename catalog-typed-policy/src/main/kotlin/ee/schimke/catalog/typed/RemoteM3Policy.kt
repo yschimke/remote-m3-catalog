@@ -112,6 +112,7 @@ fun remoteM3Policy(): UiBuilderPolicyFile =
           UiBuilderTemplateEntry.Builder("ui-builder/designs/weather-widget.json").build(),
         )
       supersedes = policySupersedes()
+      remoteJson = policyRemoteJson()
     }
     .build()
 
