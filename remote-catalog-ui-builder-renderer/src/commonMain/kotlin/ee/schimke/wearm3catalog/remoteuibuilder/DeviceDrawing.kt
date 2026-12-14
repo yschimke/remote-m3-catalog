@@ -298,8 +298,7 @@ private class Operation(
           if (extent.textOnCircle)
             drawTextOnCircle(
               values.string(node.properties["text"]) ?: "".rs,
-              px("centerXDp") ?: extent.centerX,
-              px("centerYDp") ?: extent.centerY,
+              RemoteOffset(px("centerXDp") ?: extent.centerX, px("centerYDp") ?: extent.centerY),
               px("radiusDp")
                 ?: (min(extent.width, extent.height) / 2f.rf -
                   (px("textSizeSp") ?: 14f.rdp.toPx())),

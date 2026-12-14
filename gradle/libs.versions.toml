@@ -1,5 +1,7 @@
 [versions]
-kotlin = "2.4.21"
+# On 2.5 because rc-players 4.11.0+ publishes Wasm klibs at ABI 2.5.0, which a 2.4 compiler
+# can't read (`Incompatible ABI version 2.5.0` and then `Missing stdlib class` in the Wasm compile).
+kotlin = "2.5.0"
 ktfmt = "0.29.0"
 ktfmt-cli = "0.64"
 agp = "9.5.3"
