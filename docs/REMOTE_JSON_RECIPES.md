@@ -62,9 +62,8 @@ Each recipe lists its own under `gaps`. In summary:
   `semantics` modifier has no role or merge mode.
 - **The card's click.** The card's own no-op click is written only when the design binds `click`.
 - **The theme.** Only the default (dark) `RemoteMaterialTheme` colours are covered.
-- **The font family.** The captures recorded the text font family as `default`, under the default
-  theme. This sheet's stickers record `google:Roboto Flex` (`RemoteTypographyIrCaptureTest`).
-  Whether the recipe's text should name this sheet's family is open; it restates the capture until
-  that is decided.
+- **The font family.** The recipe's text names `google:Roboto Flex`, this sheet's family, as its
+  stickers record it (`RemoteTypographyIrCaptureTest`). The captures, taken under the default theme,
+  recorded `default`, so the recipe deliberately differs from them here.
 - **The captures themselves.** They are committed files, not taken here. Capturing them in this
   module's Robolectric tests, beside the stickers, would let a library bump re-prove the recipes.
