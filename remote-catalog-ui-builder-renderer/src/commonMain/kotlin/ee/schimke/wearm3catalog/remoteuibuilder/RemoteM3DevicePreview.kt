@@ -55,8 +55,8 @@ import ee.schimke.composeai.rccreation.compose.modifier.width
 import ee.schimke.composeai.rccreation.compose.modifier.widthIn
 import ee.schimke.composeai.rccreation.compose.modifier.wrapContentSize
 import ee.schimke.composeai.rccreation.compose.modifier.zIndex
+import ee.schimke.composeai.rccreation.compose.painter.RemoteImageBitmapPainter
 import ee.schimke.composeai.rccreation.compose.painter.RemotePainter
-import ee.schimke.composeai.rccreation.compose.painter.painterRemoteImageBitmap
 import ee.schimke.composeai.rccreation.compose.shaders.RemoteBrush
 import ee.schimke.composeai.rccreation.compose.shaders.horizontalGradient
 import ee.schimke.composeai.rccreation.compose.shaders.verticalGradient
@@ -66,14 +66,15 @@ import ee.schimke.composeai.rccreation.compose.state.RemoteBoolean
 import ee.schimke.composeai.rccreation.compose.state.RemoteColor
 import ee.schimke.composeai.rccreation.compose.state.RemoteConfiguration
 import ee.schimke.composeai.rccreation.compose.state.RemoteDp
+import ee.schimke.composeai.rccreation.compose.state.RemoteImageBitmap
 import ee.schimke.composeai.rccreation.compose.state.RemoteInt
-import ee.schimke.composeai.rccreation.compose.state.asRemoteTextUnit
 import ee.schimke.composeai.rccreation.compose.state.rb
 import ee.schimke.composeai.rccreation.compose.state.rc
 import ee.schimke.composeai.rccreation.compose.state.rdp
 import ee.schimke.composeai.rccreation.compose.state.rf
 import ee.schimke.composeai.rccreation.compose.state.ri
 import ee.schimke.composeai.rccreation.compose.state.rs
+import ee.schimke.composeai.rccreation.compose.state.toRemoteTextUnit
 import ee.schimke.composeai.rccreation.compose.text.RemoteFontFamily
 import ee.schimke.composeai.rccreation.compose.text.RemoteFontVariation
 import ee.schimke.composeai.rccreation.compose.text.RemoteFontWeight
@@ -352,14 +353,14 @@ internal class RemoteDocumentTree(
 
   /**
    * The picture a button's or card's `containerImageKey` names, as the export's
-   * `painterRemoteImageBitmap(…)`; null, for the plain container, when there is no key or the
+   * `RemoteImageBitmapPainter(…)`; null, for the plain container, when there is no key or the
    * editor has not inlined that asset's bytes.
    */
   @Composable
   private fun containerImagePainter(node: UiBuilderNode): RemotePainter? {
     val bytes = document.embeddedAssetBytes(node.string("containerImageKey"))
     val bitmap = remember(bytes) { bytes?.let(::decodeDesignAssetBitmap) }
-    return remember(bitmap) { bitmap?.let { painterRemoteImageBitmap(it.rb) } }
+    return remember(bitmap) { bitmap?.let { RemoteImageBitmapPainter(RemoteImageBitmap(it)) } }
   }
 
   /**
@@ -436,7 +437,7 @@ internal class RemoteDocumentTree(
             text = "Unsupported: ${node.componentId}".rs,
             modifier = modifier,
             color = Color.Red.rc,
-            fontSize = 10.sp.asRemoteTextUnit(),
+            fontSize = 10.sp.toRemoteTextUnit(),
           )
         } else {
           RemoteBox(modifier = modifier) { RenderNode(body) }
@@ -548,8 +549,8 @@ internal class RemoteDocumentTree(
           modifier = modifier,
           color = values.color(node.properties["color"]) ?: node.remoteColor("color"),
           fontSize =
-            node.number("fontSize")?.sp?.asRemoteTextUnit()
-              ?: node.number("fontSizeSp")?.sp?.asRemoteTextUnit(),
+            node.number("fontSize")?.sp?.toRemoteTextUnit()
+              ?: node.number("fontSizeSp")?.sp?.toRemoteTextUnit(),
           fontWeight = node.fontWeight(),
           fontFamily = node.remoteFontFamily(),
           textAlign = node.textAlign(),
@@ -868,7 +869,7 @@ internal class RemoteDocumentTree(
         else
           RemoteTimeText(
             modifier = modifier,
-            fontSize = node.number("textSizeSp")?.sp?.asRemoteTextUnit(),
+            fontSize = node.number("textSizeSp")?.sp?.toRemoteTextUnit(),
             leadingText = values.string(node.properties["leadingText"]),
             trailingText = values.string(node.properties["trailingText"]),
             separator = values.string(node.properties["separator"]) ?: "·".rs,
@@ -893,7 +894,7 @@ internal class RemoteDocumentTree(
         if (bitmap == null) RemoteBox(modifier = modifier.background(Color(0x33808080).rc))
         else
           RemoteImage(
-            bitmap = bitmap.rb,
+            bitmap = RemoteImageBitmap(bitmap),
             contentDescription = node.string("contentDescription").ifEmpty { null }?.rs,
             modifier = modifier,
             contentScale = node.assetContentScale(),
@@ -913,7 +914,7 @@ internal class RemoteDocumentTree(
           text = "Unsupported: ${node.componentId}".rs,
           modifier = modifier,
           color = Color.Red.rc,
-          fontSize = 10.sp.asRemoteTextUnit(),
+          fontSize = 10.sp.toRemoteTextUnit(),
         )
       }
     }
@@ -1241,6 +1242,9 @@ private fun UiBuilderNode.textStyle(): RemoteTextStyle =
 @Composable
 private fun textRole(role: String): RemoteTextStyle? =
   when (role) {
+    "arcLarge" -> RemoteMaterialTheme.typography.arcLarge
+    "arcMedium" -> RemoteMaterialTheme.typography.arcMedium
+    "arcSmall" -> RemoteMaterialTheme.typography.arcSmall
     "displayLarge" -> RemoteMaterialTheme.typography.displayLarge
     "displayMedium" -> RemoteMaterialTheme.typography.displayMedium
     "displaySmall" -> RemoteMaterialTheme.typography.displaySmall
@@ -1318,8 +1322,8 @@ private fun RemoteTextStyle.withSpacing(node: UiBuilderNode): RemoteTextStyle {
     (node.number("lineHeight") ?: node.number("lineHeightSp"))?.takeIf { it.isFinite() && it > 0f }
   if (letterSpacing == null && lineHeight == null) return this
   return merge(
-    letterSpacing = letterSpacing?.sp?.asRemoteTextUnit(),
-    lineHeight = lineHeight?.sp?.asRemoteTextUnit(),
+    letterSpacing = letterSpacing?.sp?.toRemoteTextUnit(),
+    lineHeight = lineHeight?.sp?.toRemoteTextUnit(),
   )
 }
 

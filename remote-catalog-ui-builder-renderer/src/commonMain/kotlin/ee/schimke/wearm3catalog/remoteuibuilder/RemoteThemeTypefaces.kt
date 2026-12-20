@@ -43,6 +43,9 @@ internal fun RemoteTypography.withRoleNames(names: Map<String, String>): RemoteT
   if (names.isEmpty()) return this
   fun f(role: String) = names[role]?.let(RemoteFontFamily::Named)
   return copy(
+    arcLarge = f("arcLarge")?.let { arcLarge.copy(fontFamily = it) } ?: arcLarge,
+    arcMedium = f("arcMedium")?.let { arcMedium.copy(fontFamily = it) } ?: arcMedium,
+    arcSmall = f("arcSmall")?.let { arcSmall.copy(fontFamily = it) } ?: arcSmall,
     displayLarge = f("displayLarge")?.let { displayLarge.copy(fontFamily = it) } ?: displayLarge,
     displayMedium =
       f("displayMedium")?.let { displayMedium.copy(fontFamily = it) } ?: displayMedium,

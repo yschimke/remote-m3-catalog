@@ -1,13 +1,13 @@
 {
   "$comment": "The AndroidX Wear Remote Compose Material 3 samples pin for :samples-catalog. `ref` is a COMMIT SHA and never a branch, so a render is reproducible and an upstream bump is a reviewable diff. Bumping `wear-compose-remote` in gradle/libs.versions.toml means re-resolving this ref in the same PR. `paths` includes both the `@Sampled` sources and `previews/utils` (which supplies `RemoteComponentPreviewWrapper`, `ImageUtils`, `TestImageVectors`, and `ProfilePreviewParameterProvider`). `resourcePaths` carries the drawables the samples resolve `R.drawable.*` against.",
   "repo": "https://github.com/androidx/androidx",
-  "ref": "4959014fabde1bfb5c9ba530adc865690c1bbdc5",
-  "refDescription": "androidx-main as of 2026-11-20, matching androidx.wear.compose.remote:remote-material3 1.0.0-alpha17 / compose-remote 1.0.0-alpha25 (published 2026-12-02) right before the alpha26 RemoteProfile rename (ab96959ef5).",
+  "ref": "1bb22c8f46681ace84c6565c2172a40435906513",
+  "refDescription": "androidx-main as of 2026-12-16, matching androidx.wear.compose.remote:remote-material3 1.0.0-alpha18 / compose-remote 1.0.0-alpha26 (published 2026-12-16) right before the post-cut RemoteAction move (f17b008bf8).",
   "paths": [
     "wear/compose/remote/remote-material3/samples/src/main/java/androidx/wear/compose/remote/material3/samples",
     "wear/compose/remote/remote-material3/samples/src/main/java/androidx/wear/compose/remote/material3/previews/utils"
   ],
-  "artifactVersion": "1.0.0-alpha17",
+  "artifactVersion": "1.0.0-alpha18",
   "artifactCoordinates": "androidx.wear.compose.remote:remote-material3",
   "resourcePaths": [
     "wear/compose/remote/remote-material3/samples/src/main/res"

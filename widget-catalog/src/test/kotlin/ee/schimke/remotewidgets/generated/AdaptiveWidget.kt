@@ -4,6 +4,7 @@
 package ee.schimke.remotewidgets.generated
 
 import android.content.Context
+import androidx.compose.remote.creation.compose.capture.toRemoteProfile
 import androidx.compose.remote.creation.compose.layout.RemoteBox
 import androidx.compose.remote.creation.compose.layout.RemoteComposable
 import androidx.compose.remote.creation.compose.modifier.RemoteModifier
@@ -39,6 +40,6 @@ class AdaptiveWidget : RemoteComposeWidget() {
 @Preview(name = "4x1", widthDp = 276, heightDp = 102)
 @Composable
 fun AdaptiveWidgetPreview() =
-    RemoteContentPreview(profile = RcPlatformProfiles.WIDGETS_V6) {
+    RemoteContentPreview(profile = RcPlatformProfiles.WIDGETS_V6.toRemoteProfile()) {
         AdaptiveWidget().Content(LocalContext.current, 0)
     }

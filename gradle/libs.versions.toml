@@ -120,7 +120,7 @@ composePreviewCore = "2.109.2"
 # remotecompose-json moves on its own: 2.111.0 adds the `colorTween` operation the switch recipe in
 # ui-builder.policy.json writes (compose-ai-tools#6885). Its siblings were not republished at 2.111.0.
 composePreviewRemoteJson = "2.111.0"
-composePreviewDaemon = "3.30.4"
+composePreviewDaemon = "3.30.8"
 # compose-preview-daemon's release guard publishes each module only when it changed, so ITS OWN
 # artifacts move on independent lines too: 3.9.x shipped `data-remotecompose-connector` (and the
 # `daemon-core` it pins) at 3.9.2 while holding `preview-annotations` and
@@ -128,7 +128,7 @@ composePreviewDaemon = "3.30.4"
 # ref over all three made Renovate propose 3.9.2 for the pair that was never uploaded, and #637
 # failed resolution ("Could not find ee.schimke.composeai:preview-annotations:3.9.2"). Same cure as
 # above: a ref per line, and a Renovate group per ref.
-composePreviewDaemonAnnotations = "3.30.4"
+composePreviewDaemonAnnotations = "3.30.5"
 
 # The UI-builder exporter, from yschimke/compose-preview-server, on its own release line — a
 # different repository from the compose-ai-tools artifacts above and versioned by it. Test-only:
@@ -164,7 +164,7 @@ uiBuilderSource = "3.69.0"
 # Remote Material 3 the JVM and Wasm modules record with now that `vendor/` is gone.
 # 4.13.3 stops a running bounds animation restarting on every approach measure (rc-players#1165);
 # before it `CmpAndroidPlayerTrialTest` looped forever under the paused test clock.
-rcPlayers = "4.13.3"
+rcPlayers = "4.18.1"
 
 # materialkolor — the dynamic-colour engine Confetti Wear builds its conference palettes with. The
 # declared themes in `CatalogThemes.kt` reproduce them by running the same seed through the same
@@ -181,10 +181,10 @@ materialkolor = "5.0.1"
 # Compose beta line; this one deliberately is not, which is why the two were always separate
 # modules rather than two source sets and could split into two repositories (see
 # remote-catalog/build.gradle.kts).
-compose-remote = "1.0.0-alpha25"
-wear-compose-remote = "1.0.0-alpha17"
-glance-wear = "1.0.0-alpha24"
-compose-remote-foundation = "1.0.0-alpha08"
+compose-remote = "1.0.0-alpha26"
+wear-compose-remote = "1.0.0-alpha18"
+glance-wear = "1.0.0-alpha25"
+compose-remote-foundation = "1.0.0-alpha09"
 
 # Pre-release compose-ui for `:remote-catalog`. The alpha remote artifacts align with the Compose
 # 1.11+ line (1.11.0 is the first release shipping `PreviewWrapper`), so that module pins explicit

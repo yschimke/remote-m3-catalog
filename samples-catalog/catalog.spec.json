@@ -57,21 +57,21 @@
           "preview": "RemoteButtonSimpleSample",
           "caption": "RemoteButtonSimpleSample — upstream AndroidX sample for `RemoteButton`.",
           "sourceFile": "src/main/kotlin/upstream/androidx/wear/compose/remote/material3/samples/RemoteButtonSample.kt",
-          "bodyLine": 50
+          "bodyLine": 51
         },
         {
           "componentId": "RemoteButton/RemoteButtonWithIconAndSecondaryLabelSample",
           "preview": "RemoteButtonWithIconAndSecondaryLabelSample",
           "caption": "RemoteButtonWithIconAndSecondaryLabelSample — upstream AndroidX sample for `RemoteButton`.",
           "sourceFile": "src/main/kotlin/upstream/androidx/wear/compose/remote/material3/samples/RemoteButtonSample.kt",
-          "bodyLine": 63
+          "bodyLine": 64
         },
         {
           "componentId": "RemoteButton/RemoteButtonWithContainerPainterSample",
           "preview": "RemoteButtonWithContainerPainterSample",
           "caption": "RemoteButtonWithContainerPainterSample — upstream AndroidX sample for `RemoteButton`.",
           "sourceFile": "src/main/kotlin/upstream/androidx/wear/compose/remote/material3/samples/RemoteButtonSample.kt",
-          "bodyLine": 83
+          "bodyLine": 84
         }
       ]
     },
@@ -147,7 +147,7 @@
           "preview": "RemoteCompactButtonSimpleSample",
           "caption": "RemoteCompactButtonSimpleSample — upstream AndroidX sample for `RemoteCompactButton`.",
           "sourceFile": "src/main/kotlin/upstream/androidx/wear/compose/remote/material3/samples/RemoteCompactButtonSample.kt",
-          "bodyLine": 36
+          "bodyLine": 37
         }
       ]
     },
@@ -185,28 +185,28 @@
           "preview": "RemoteEdgeButtonSample",
           "caption": "RemoteEdgeButtonSample — upstream AndroidX sample for `RemoteEdgeButton`.",
           "sourceFile": "src/main/kotlin/upstream/androidx/wear/compose/remote/material3/samples/RemoteEdgeButtonSample.kt",
-          "bodyLine": 41
+          "bodyLine": 42
         },
         {
           "componentId": "RemoteEdgeButton/RemoteEdgeButtonIconSample",
           "preview": "RemoteEdgeButtonIconSample",
           "caption": "RemoteEdgeButtonIconSample — upstream AndroidX sample for `RemoteEdgeButton`.",
           "sourceFile": "src/main/kotlin/upstream/androidx/wear/compose/remote/material3/samples/RemoteEdgeButtonSample.kt",
-          "bodyLine": 58
+          "bodyLine": 59
         },
         {
           "componentId": "RemoteEdgeButton/RemoteEdgeButtonFilledTonalSample",
           "preview": "RemoteEdgeButtonFilledTonalSample",
           "caption": "RemoteEdgeButtonFilledTonalSample — upstream AndroidX sample for `RemoteEdgeButton`.",
           "sourceFile": "src/main/kotlin/upstream/androidx/wear/compose/remote/material3/samples/RemoteEdgeButtonSample.kt",
-          "bodyLine": 81
+          "bodyLine": 82
         },
         {
           "componentId": "RemoteEdgeButton/RemoteEdgeButtonMultiLineSample",
           "preview": "RemoteEdgeButtonMultiLineSample",
           "caption": "RemoteEdgeButtonMultiLineSample — upstream AndroidX sample for `RemoteEdgeButton`.",
           "sourceFile": "src/main/kotlin/upstream/androidx/wear/compose/remote/material3/samples/RemoteEdgeButtonSample.kt",
-          "bodyLine": 98
+          "bodyLine": 99
         }
       ]
     },
@@ -449,21 +449,21 @@
           "preview": "RemoteTextButtonSimpleSample",
           "caption": "RemoteTextButtonSimpleSample — upstream AndroidX sample for `RemoteTextButton`.",
           "sourceFile": "src/main/kotlin/upstream/androidx/wear/compose/remote/material3/samples/RemoteTextButtonSample.kt",
-          "bodyLine": 41
+          "bodyLine": 42
         },
         {
           "componentId": "RemoteTextButton/RemoteFilledTonalTextButtonSample",
           "preview": "RemoteFilledTonalTextButtonSample",
           "caption": "RemoteFilledTonalTextButtonSample — upstream AndroidX sample for `RemoteTextButton`.",
           "sourceFile": "src/main/kotlin/upstream/androidx/wear/compose/remote/material3/samples/RemoteTextButtonSample.kt",
-          "bodyLine": 65
+          "bodyLine": 66
         },
         {
           "componentId": "RemoteTextButton/RemoteTextButtonWithCornerAnimationSample",
           "preview": "RemoteTextButtonWithCornerAnimationSample",
           "caption": "RemoteTextButtonWithCornerAnimationSample — upstream AndroidX sample for `RemoteTextButton`.",
           "sourceFile": "src/main/kotlin/upstream/androidx/wear/compose/remote/material3/samples/RemoteTextButtonSample.kt",
-          "bodyLine": 83
+          "bodyLine": 84
         }
       ]
     },

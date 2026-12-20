@@ -4,6 +4,7 @@
 package ee.schimke.remotewidgets.generated
 
 import android.content.Context
+import androidx.compose.remote.creation.compose.capture.toRemoteProfile
 import androidx.compose.remote.creation.compose.layout.RemoteAlignment
 import androidx.compose.remote.creation.compose.layout.RemoteBox
 import androidx.compose.remote.creation.compose.layout.RemoteComposable
@@ -45,6 +46,6 @@ class CounterWidget : RemoteComposeWidget() {
 @Preview(name = "3x2", widthDp = 203, heightDp = 220)
 @Composable
 fun CounterWidgetPreview() =
-    RemoteContentPreview(profile = RcPlatformProfiles.WIDGETS_V6) {
+    RemoteContentPreview(profile = RcPlatformProfiles.WIDGETS_V6.toRemoteProfile()) {
         CounterWidget().Content(LocalContext.current, 0)
     }

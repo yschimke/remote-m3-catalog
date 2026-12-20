@@ -4,6 +4,7 @@
 package ee.schimke.remotewidgets.generated
 
 import android.content.Context
+import androidx.compose.remote.creation.compose.capture.toRemoteProfile
 import androidx.compose.remote.creation.compose.layout.RemoteAlignment
 import androidx.compose.remote.creation.compose.layout.RemoteBox
 import androidx.compose.remote.creation.compose.layout.RemoteComposable
@@ -44,6 +45,6 @@ class HelloWidget : RemoteComposeWidget() {
 @Preview(name = "3x1", widthDp = 203, heightDp = 102)
 @Composable
 fun HelloWidgetPreview() =
-    RemoteContentPreview(profile = RcPlatformProfiles.WIDGETS_V6) {
+    RemoteContentPreview(profile = RcPlatformProfiles.WIDGETS_V6.toRemoteProfile()) {
         HelloWidget().Content(LocalContext.current, 0)
     }
