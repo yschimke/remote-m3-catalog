@@ -12,7 +12,7 @@ import ee.schimke.composeai.rccreation.compose.modifier.role
 import ee.schimke.composeai.rccreation.compose.modifier.semantics
 import ee.schimke.composeai.rccreation.compose.modifier.stateDescription
 import ee.schimke.composeai.rccreation.compose.modifier.visibility
-import ee.schimke.composeai.rccreation.compose.state.asRemoteDp
+import ee.schimke.composeai.rccreation.compose.state.RemoteDp
 import ee.schimke.composeai.rccreation.compose.state.rb
 import ee.schimke.composeai.rccreation.compose.state.rf
 import kotlinx.serialization.json.JsonObject
@@ -81,7 +81,7 @@ internal fun RemoteModifier.remoteCall(
     }
     "visibility" -> values.int(args["visible"])?.let { visibility(it) } ?: this
     "defaultMinSize" ->
-      defaultMinSize(float("minWidth")?.asRemoteDp(), float("minHeight")?.asRemoteDp())
+      defaultMinSize(float("minWidth")?.let(::RemoteDp), float("minHeight")?.let(::RemoteDp))
     "basicMarquee" -> {
       val repeatDelay = literal("repeatDelayMillis")?.floatOrNull ?: 1_200f
       basicMarquee(

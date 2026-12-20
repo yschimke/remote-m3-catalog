@@ -278,6 +278,9 @@ private fun componentRemoteText(): UiBuilderAuthoredComponent =
             required = false,
             allowedValues =
               listOf(
+                JsonPrimitive("arcLarge"),
+                JsonPrimitive("arcMedium"),
+                JsonPrimitive("arcSmall"),
                 JsonPrimitive("displayLarge"),
                 JsonPrimitive("displayMedium"),
                 JsonPrimitive("displaySmall"),
@@ -298,14 +301,14 @@ private fun componentRemoteText(): UiBuilderAuthoredComponent =
                 JsonPrimitive("numeralExtraSmall"),
               ),
             notes =
-              "A role on this catalog's type scale, written as `style = RemoteMaterialTheme.typography.<role>`. This is the way to set type here: a role carries size, weight, line height and letter spacing together through `RemoteTextStyle`, which is why the catalog's own stickers pass a role OR an explicit size and never both. The eighteen are `RemoteTypography`'s own and are NOT the Material 3 fifteen — there is no `headline` on a watch, and there are five `numeral` roles a time or a metric is set in. A role this class does not have would export as a call that does not compile, so the list is exactly what it publishes.",
+              "A role on this catalog's type scale, written as `style = RemoteMaterialTheme.typography.<role>`. This is the way to set type here: a role carries size, weight, line height and letter spacing together through `RemoteTextStyle`, which is why the catalog's own stickers pass a role OR an explicit size and never both. The twenty-one are `RemoteTypography`'s own and are NOT the Material 3 fifteen — there is no `headline` on a watch, and there are three `arc` and five `numeral` roles a curved label, time or metric is set in. A role this class does not have would export as a call that does not compile, so the list is exactly what it publishes.",
           ),
           property(
             "fontSize",
             JsonValueTypeV1.NUMBER,
             required = false,
             notes =
-              "Size in sp, as an override on top of `style` rather than a substitute for it — set it alone and everything else about the type comes from the ambient style. Spelled the parameter's own way; a design authored against the borrowed `m3/text` says `fontSizeSp` and the writer reads both. A whole number writes `22.rsp`; a fractional one writes `14.5f.sp.asRemoteTextUnit()`, because `RemoteTextUnitKt` publishes no `Float.rsp`.",
+              "Size in sp, as an override on top of `style` rather than a substitute for it — set it alone and everything else about the type comes from the ambient style. Spelled the parameter's own way; a design authored against the borrowed `m3/text` says `fontSizeSp` and the writer reads both. A whole number writes `22.rsp`; a fractional one writes `14.5f.sp.toRemoteTextUnit()`, because `RemoteTextUnitKt` publishes no `Float.rsp`.",
           ),
           property(
             "color",

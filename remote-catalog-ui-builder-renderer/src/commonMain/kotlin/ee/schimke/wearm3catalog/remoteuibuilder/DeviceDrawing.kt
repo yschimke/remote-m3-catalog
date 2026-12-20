@@ -6,6 +6,7 @@ import androidx.compose.ui.graphics.PathSegment
 import androidx.compose.ui.graphics.vector.PathParser
 import ee.schimke.composeai.rccreation.compose.layout.RemoteCanvas
 import ee.schimke.composeai.rccreation.compose.layout.RemoteComposable
+import ee.schimke.composeai.rccreation.compose.layout.RemoteCornerRadius
 import ee.schimke.composeai.rccreation.compose.layout.RemoteDrawScope
 import ee.schimke.composeai.rccreation.compose.layout.RemoteOffset
 import ee.schimke.composeai.rccreation.compose.layout.RemoteSize
@@ -17,11 +18,11 @@ import ee.schimke.composeai.rccreation.compose.shaders.radialGradient
 import ee.schimke.composeai.rccreation.compose.shaders.sweepGradient
 import ee.schimke.composeai.rccreation.compose.shaders.verticalGradient
 import ee.schimke.composeai.rccreation.compose.state.RemoteColor
+import ee.schimke.composeai.rccreation.compose.state.RemoteDp
 import ee.schimke.composeai.rccreation.compose.state.RemoteFloat
 import ee.schimke.composeai.rccreation.compose.state.RemotePaint
 import ee.schimke.composeai.rccreation.compose.state.RemotePaintingStyle
 import ee.schimke.composeai.rccreation.compose.state.RemoteStrokeCap
-import ee.schimke.composeai.rccreation.compose.state.asRemoteDp
 import ee.schimke.composeai.rccreation.compose.state.clamp
 import ee.schimke.composeai.rccreation.compose.state.min
 import ee.schimke.composeai.rccreation.compose.state.rc
@@ -108,7 +109,8 @@ private class Operation(
 
   fun draw(scope: RemoteDrawScope, extent: Extent, values: DocumentValues) {
     with(scope) {
-      fun px(name: String): RemoteFloat? = values.float(node.properties[name])?.asRemoteDp()?.toPx()
+      fun px(name: String): RemoteFloat? =
+        values.float(node.properties[name])?.let(::RemoteDp)?.toPx()
       fun float(name: String): RemoteFloat? = values.float(node.properties[name])
       // Computed paint is lowered here rather than in composition, so a loop index reaches it.
       val alpha = float("alpha")
@@ -229,7 +231,7 @@ private class Operation(
         "draw/rect" -> {
           val radius = px("cornerRadiusDp")
           if (radius == null) drawRect(paint, topLeft, size)
-          else drawRoundRect(paint, topLeft, size, RemoteOffset(radius, radius))
+          else drawRoundRect(paint, topLeft, size, RemoteCornerRadius(radius, radius))
         }
         "draw/oval" -> drawOval(paint, topLeft, size)
         "draw/arc" ->

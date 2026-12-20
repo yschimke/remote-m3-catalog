@@ -49,6 +49,9 @@ private fun RemoteTypography.withFamilies(
 ): RemoteTypography {
   fun RemoteTextStyle.on(family: RemoteFontFamily) = copy(fontFamily = family)
   return copy(
+    arcLarge = arcLarge.on(display),
+    arcMedium = arcMedium.on(display),
+    arcSmall = arcSmall.on(display),
     displayLarge = displayLarge.on(display),
     displayMedium = displayMedium.on(display),
     displaySmall = displaySmall.on(display),
