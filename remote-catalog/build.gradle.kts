@@ -96,15 +96,17 @@ if (remoteSnapshotBuild != null) {
 }
 
 val remoteComposeConnector = libs.composeai.remotecompose.connector.get()
+val remoteComposeCoreVersion = libs.versions.composePreviewDaemonAnnotations.get()
 
 configurations.configureEach {
   resolutionStrategy {
     // Keep the connector on `composePreviewDaemon` even when a test-only dependency (such as
     // `compose-preview-ui-builder-export`) imports a newer `compose-preview-daemon-bom`
     // transitively; `composePreviewDaemon` and `rcPlayers` must move together.
+    // `data-remotecompose-core` is published only when it changes (3.30.5 in daemon BOM 3.30.8).
     force(
       remoteComposeConnector,
-      "${remoteComposeConnector.group}:data-remotecompose-core:${remoteComposeConnector.version}",
+      "${remoteComposeConnector.group}:data-remotecompose-core:$remoteComposeCoreVersion",
     )
   }
   exclude(group = "org.jetbrains.skiko")

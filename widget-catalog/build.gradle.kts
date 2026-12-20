@@ -70,12 +70,13 @@ android {
 // Both sheets record with AndroidX's published writer. `remote-material3` is deliberately absent
 // from the dependencies below: nothing here may ask for it.
 val remoteComposeConnector = libs.composeai.remotecompose.connector.get()
+val remoteComposeCoreVersion = libs.versions.composePreviewDaemonAnnotations.get()
 
 configurations.configureEach {
   resolutionStrategy {
     force(
       remoteComposeConnector,
-      "${remoteComposeConnector.group}:data-remotecompose-core:${remoteComposeConnector.version}",
+      "${remoteComposeConnector.group}:data-remotecompose-core:$remoteComposeCoreVersion",
     )
   }
   exclude(group = "org.jetbrains.skiko")
