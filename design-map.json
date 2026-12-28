@@ -2087,16 +2087,592 @@
     {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/EdgeButtonPreviews.kt#EdgeButtonRemote",
       "source": "figma",
-      "ref": "figma:B24oss2tTeXAFykyeyusz0/36601:6587",
+      "ref": [
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/36601:6587"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/36601:4589",
+          "state": "extra-small"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98948",
+          "state": "extra-small-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98764",
+          "state": "disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/36604:6593",
+          "state": "medium"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98932",
+          "state": "medium-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/36604:6601",
+          "state": "large"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98788",
+          "state": "large-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/36944:34595",
+          "state": "icon-extra-small"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98844",
+          "state": "icon-extra-small-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/36944:34611",
+          "state": "icon"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98852",
+          "state": "icon-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/36944:34627",
+          "state": "icon-medium"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98876",
+          "state": "icon-medium-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/36944:34643",
+          "state": "icon-large"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98900",
+          "state": "icon-large-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:37725",
+          "state": "filled-variant-extra-small"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:38564",
+          "state": "filled-variant-extra-small-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:37733",
+          "state": "filled-variant"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:38572",
+          "state": "filled-variant-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:37741",
+          "state": "filled-variant-medium"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:38580",
+          "state": "filled-variant-medium-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:37749",
+          "state": "filled-variant-large"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:38588",
+          "state": "filled-variant-large-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:37789",
+          "state": "filled-variant-icon-extra-small"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:38628",
+          "state": "filled-variant-icon-extra-small-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:37797",
+          "state": "filled-variant-icon"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:38636",
+          "state": "filled-variant-icon-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:37805",
+          "state": "filled-variant-icon-medium"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:38644",
+          "state": "filled-variant-icon-medium-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:37813",
+          "state": "filled-variant-icon-large"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46812:38652",
+          "state": "filled-variant-icon-large-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98048",
+          "state": "tonal-extra-small"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98868",
+          "state": "tonal-extra-small-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98064",
+          "state": "tonal"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98884",
+          "state": "tonal-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98080",
+          "state": "tonal-medium"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98772",
+          "state": "tonal-medium-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98096",
+          "state": "tonal-large"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98804",
+          "state": "tonal-large-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98112",
+          "state": "tonal-icon-extra-small"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98964",
+          "state": "tonal-icon-extra-small-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98136",
+          "state": "tonal-icon"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98972",
+          "state": "tonal-icon-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98144",
+          "state": "tonal-icon-medium"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98980",
+          "state": "tonal-icon-medium-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98160",
+          "state": "tonal-icon-large"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/38425:98988",
+          "state": "tonal-icon-large-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255667",
+          "state": "outlined-extra-small"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255820",
+          "state": "outlined-extra-small-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255676",
+          "state": "outlined"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255829",
+          "state": "outlined-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255685",
+          "state": "outlined-medium"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255838",
+          "state": "outlined-medium-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255694",
+          "state": "outlined-large"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255847",
+          "state": "outlined-large-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255703",
+          "state": "outlined-icon-extra-small"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255856",
+          "state": "outlined-icon-extra-small-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255713",
+          "state": "outlined-icon"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255865",
+          "state": "outlined-icon-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255722",
+          "state": "outlined-icon-medium"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255874",
+          "state": "outlined-icon-medium-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255731",
+          "state": "outlined-icon-large"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/48566:255883",
+          "state": "outlined-icon-large-disabled"
+        }
+      ],
       "refSet": "figma:B24oss2tTeXAFykyeyusz0/36601:6586",
-      "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320"
+      "previewId": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_extra-small",
+          "state": "extra-small"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_extra-small-disabled",
+          "state": "extra-small-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_disabled",
+          "state": "disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_medium",
+          "state": "medium"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_medium-disabled",
+          "state": "medium-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_large",
+          "state": "large"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_large-disabled",
+          "state": "large-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-extra-small",
+          "state": "icon-extra-small"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-extra-small-disabled",
+          "state": "icon-extra-small-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon",
+          "state": "icon"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-disabled",
+          "state": "icon-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-medium",
+          "state": "icon-medium"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-medium-disabled",
+          "state": "icon-medium-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-large",
+          "state": "icon-large"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_icon-large-disabled",
+          "state": "icon-large-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-extra-small",
+          "state": "filled-variant-extra-small"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-extra-small-disabled",
+          "state": "filled-variant-extra-small-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant",
+          "state": "filled-variant"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-disabled",
+          "state": "filled-variant-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-medium",
+          "state": "filled-variant-medium"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-medium-disabled",
+          "state": "filled-variant-medium-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-large",
+          "state": "filled-variant-large"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-large-disabled",
+          "state": "filled-variant-large-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-extra-small",
+          "state": "filled-variant-icon-extra-small"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-extra-small-disabled",
+          "state": "filled-variant-icon-extra-small-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon",
+          "state": "filled-variant-icon"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-disabled",
+          "state": "filled-variant-icon-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-medium",
+          "state": "filled-variant-icon-medium"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-medium-disabled",
+          "state": "filled-variant-icon-medium-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-large",
+          "state": "filled-variant-icon-large"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_filled-variant-icon-large-disabled",
+          "state": "filled-variant-icon-large-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-extra-small",
+          "state": "tonal-extra-small"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-extra-small-disabled",
+          "state": "tonal-extra-small-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal",
+          "state": "tonal"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-disabled",
+          "state": "tonal-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-medium",
+          "state": "tonal-medium"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-medium-disabled",
+          "state": "tonal-medium-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-large",
+          "state": "tonal-large"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-large-disabled",
+          "state": "tonal-large-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-extra-small",
+          "state": "tonal-icon-extra-small"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-extra-small-disabled",
+          "state": "tonal-icon-extra-small-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon",
+          "state": "tonal-icon"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-disabled",
+          "state": "tonal-icon-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-medium",
+          "state": "tonal-icon-medium"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-medium-disabled",
+          "state": "tonal-icon-medium-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-large",
+          "state": "tonal-icon-large"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_tonal-icon-large-disabled",
+          "state": "tonal-icon-large-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-extra-small",
+          "state": "outlined-extra-small"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-extra-small-disabled",
+          "state": "outlined-extra-small-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined",
+          "state": "outlined"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-disabled",
+          "state": "outlined-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-medium",
+          "state": "outlined-medium"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-medium-disabled",
+          "state": "outlined-medium-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-large",
+          "state": "outlined-large"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-large-disabled",
+          "state": "outlined-large-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-extra-small",
+          "state": "outlined-icon-extra-small"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-extra-small-disabled",
+          "state": "outlined-icon-extra-small-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon",
+          "state": "outlined-icon"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-disabled",
+          "state": "outlined-icon-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-medium",
+          "state": "outlined-icon-medium"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-medium-disabled",
+          "state": "outlined-icon-medium-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-large",
+          "state": "outlined-icon-large"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.EdgeButtonPreviewsKt.EdgeButtonRemote_width=227dp,height=100dp,dpi=320_VARIANT_outlined-icon-large-disabled",
+          "state": "outlined-icon-large-disabled"
+        }
+      ]
     },
     {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/LinearProgressPreviews.kt#LinearProgressRemote",
       "source": "figma",
-      "ref": "figma:B24oss2tTeXAFykyeyusz0/45011:259221",
+      "ref": [
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/45011:259221"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/45096:30183",
+          "state": "min"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46818:60712",
+          "state": "20"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/45011:259368",
+          "state": "complete"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46375:9403",
+          "state": "min-small"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46375:9407",
+          "state": "20-small"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46375:9383",
+          "size": "small"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/46375:9391",
+          "state": "complete-small"
+        }
+      ],
       "refSet": "figma:B24oss2tTeXAFykyeyusz0/45011:259051",
-      "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320"
+      "previewId": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_min",
+          "state": "min"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_20",
+          "state": "20"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_complete",
+          "state": "complete"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_min-small",
+          "state": "min-small"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_20-small",
+          "state": "20-small"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_small",
+          "size": "small"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.LinearProgressPreviewsKt.LinearProgressRemote_width=227dp,height=100dp,dpi=320_VARIANT_complete-small",
+          "state": "complete-small"
+        }
+      ]
     },
     {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/ListHeaderPreviews.kt#ListHeaderRemote",
@@ -2392,23 +2968,215 @@
     {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#CheckboxRowRemote",
       "source": "figma",
-      "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85642",
+      "ref": [
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85642"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85681",
+          "state": "unselected"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35276:85470",
+          "state": "split"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85759",
+          "state": "disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/39901:67929",
+          "state": "unselected-split"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85720",
+          "state": "unselected-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/39901:68053",
+          "state": "split-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/39901:68045",
+          "state": "unselected-split-disabled"
+        }
+      ],
       "refSet": "figma:B24oss2tTeXAFykyeyusz0/35276:84869",
-      "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320"
+      "previewId": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected",
+          "state": "unselected"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_split",
+          "state": "split"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_disabled",
+          "state": "disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-split",
+          "state": "unselected-split"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-disabled",
+          "state": "unselected-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_split-disabled",
+          "state": "split-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.CheckboxRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-split-disabled",
+          "state": "unselected-split-disabled"
+        }
+      ]
     },
     {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#RadioRowRemote",
       "source": "figma",
-      "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85655",
+      "ref": [
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85655"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85694",
+          "state": "unselected"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35276:85752",
+          "state": "split"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85772",
+          "state": "disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/39901:67937",
+          "state": "unselected-split"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85733",
+          "state": "unselected-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/39901:68069",
+          "state": "split-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/39901:68061",
+          "state": "unselected-split-disabled"
+        }
+      ],
       "refSet": "figma:B24oss2tTeXAFykyeyusz0/35276:84869",
-      "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320"
+      "previewId": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected",
+          "state": "unselected"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_split",
+          "state": "split"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_disabled",
+          "state": "disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-split",
+          "state": "unselected-split"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-disabled",
+          "state": "unselected-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_split-disabled",
+          "state": "split-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.RadioRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-split-disabled",
+          "state": "unselected-split-disabled"
+        }
+      ]
     },
     {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SelectionPreviews.kt#SwitchRowRemote",
       "source": "figma",
-      "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85629",
+      "ref": [
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85629"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85668",
+          "state": "unselected"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35276:84912",
+          "state": "split"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85746",
+          "state": "disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/39901:67921",
+          "state": "unselected-split"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/35326:85707",
+          "state": "unselected-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/39901:68037",
+          "state": "split-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/39901:68029",
+          "state": "unselected-split-disabled"
+        }
+      ],
       "refSet": "figma:B24oss2tTeXAFykyeyusz0/35276:84869",
-      "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320"
+      "previewId": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected",
+          "state": "unselected"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_split",
+          "state": "split"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_disabled",
+          "state": "disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-split",
+          "state": "unselected-split"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-disabled",
+          "state": "unselected-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_split-disabled",
+          "state": "split-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SelectionPreviewsKt.SwitchRowRemote_width=227dp,height=100dp,dpi=320_VARIANT_unselected-split-disabled",
+          "state": "unselected-split-disabled"
+        }
+      ]
     },
     {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/ShapePreviews.kt#MaterialShapesRemote",
@@ -2700,16 +3468,368 @@
     {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/SliderPreviews.kt#ValueSliderRemote",
       "source": "figma",
-      "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37256",
+      "ref": [
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37256"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:36893",
+          "state": "three-increments-low"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:37977",
+          "state": "three-increments-low-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37128",
+          "state": "three-increments"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:37993",
+          "state": "three-increments-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37495",
+          "state": "three-increments-full"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38009",
+          "state": "three-increments-full-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:36912",
+          "state": "four-increments-low"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38023",
+          "state": "four-increments-low-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37238",
+          "state": "four-increments"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38041",
+          "state": "four-increments-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37511",
+          "state": "four-increments-full"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38059",
+          "state": "four-increments-full-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:36952",
+          "state": "low"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38074",
+          "state": "low-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38094",
+          "state": "disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37547",
+          "state": "full"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38114",
+          "state": "full-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:36996",
+          "state": "six-increments-low"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38130",
+          "state": "six-increments-low-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37276",
+          "state": "six-increments"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38152",
+          "state": "six-increments-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37567",
+          "state": "six-increments-full"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38174",
+          "state": "six-increments-full-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37044",
+          "state": "seven-increments-low"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38191",
+          "state": "seven-increments-low-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37298",
+          "state": "seven-increments"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38215",
+          "state": "seven-increments-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37589",
+          "state": "seven-increments-full"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38239",
+          "state": "seven-increments-full-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37090",
+          "state": "continuous-low"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38257",
+          "state": "continuous-low-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37350",
+          "state": "continuous"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38275",
+          "state": "continuous-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43711:37529",
+          "state": "continuous-full"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/43718:38293",
+          "state": "continuous-full-disabled"
+        }
+      ],
       "refSet": "figma:B24oss2tTeXAFykyeyusz0/34828:79081",
-      "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320"
+      "previewId": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_three-increments-low",
+          "state": "three-increments-low"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_three-increments-low-disabled",
+          "state": "three-increments-low-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_three-increments",
+          "state": "three-increments"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_three-increments-disabled",
+          "state": "three-increments-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_three-increments-full",
+          "state": "three-increments-full"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_three-increments-full-disabled",
+          "state": "three-increments-full-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_four-increments-low",
+          "state": "four-increments-low"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_four-increments-low-disabled",
+          "state": "four-increments-low-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_four-increments",
+          "state": "four-increments"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_four-increments-disabled",
+          "state": "four-increments-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_four-increments-full",
+          "state": "four-increments-full"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_four-increments-full-disabled",
+          "state": "four-increments-full-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_low",
+          "state": "low"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_low-disabled",
+          "state": "low-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_disabled",
+          "state": "disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_full",
+          "state": "full"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_full-disabled",
+          "state": "full-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_six-increments-low",
+          "state": "six-increments-low"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_six-increments-low-disabled",
+          "state": "six-increments-low-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_six-increments",
+          "state": "six-increments"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_six-increments-disabled",
+          "state": "six-increments-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_six-increments-full",
+          "state": "six-increments-full"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_six-increments-full-disabled",
+          "state": "six-increments-full-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_seven-increments-low",
+          "state": "seven-increments-low"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_seven-increments-low-disabled",
+          "state": "seven-increments-low-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_seven-increments",
+          "state": "seven-increments"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_seven-increments-disabled",
+          "state": "seven-increments-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_seven-increments-full",
+          "state": "seven-increments-full"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_seven-increments-full-disabled",
+          "state": "seven-increments-full-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_continuous-low",
+          "state": "continuous-low"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_continuous-low-disabled",
+          "state": "continuous-low-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_continuous",
+          "state": "continuous"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_continuous-disabled",
+          "state": "continuous-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_continuous-full",
+          "state": "continuous-full"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.SliderPreviewsKt.ValueSliderRemote_width=227dp,height=100dp,dpi=320_VARIANT_continuous-full-disabled",
+          "state": "continuous-full-disabled"
+        }
+      ]
     },
     {
       "code": "remote-catalog/src/main/kotlin/ee/schimke/wearm3catalog/remote/StepperPreviews.kt#ValueStepperRemote",
       "source": "figma",
-      "ref": "figma:B24oss2tTeXAFykyeyusz0/45007:258717",
+      "ref": [
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/45007:258717"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/45007:258722",
+          "state": "disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/44993:61163",
+          "state": "no-button-fill"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/44993:97953",
+          "state": "icon"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/44998:8717",
+          "state": "icon-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/44998:9084",
+          "state": "icon-no-button-fill"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/44998:8712",
+          "state": "no-button-fill-disabled"
+        },
+        {
+          "ref": "figma:B24oss2tTeXAFykyeyusz0/44998:9089",
+          "state": "icon-no-button-fill-disabled"
+        }
+      ],
       "refSet": "figma:B24oss2tTeXAFykyeyusz0/44993:61162",
-      "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320"
+      "previewId": [
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_disabled",
+          "state": "disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_no-button-fill",
+          "state": "no-button-fill"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_icon",
+          "state": "icon"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_icon-disabled",
+          "state": "icon-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_icon-no-button-fill",
+          "state": "icon-no-button-fill"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_no-button-fill-disabled",
+          "state": "no-button-fill-disabled"
+        },
+        {
+          "previewId": "ee.schimke.wearm3catalog.remote.StepperPreviewsKt.ValueStepperRemote_width=227dp,height=227dp,dpi=320_VARIANT_icon-no-button-fill-disabled",
+          "state": "icon-no-button-fill-disabled"
+        }
+      ]
     }
   ]
 }

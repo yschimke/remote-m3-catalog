@@ -53,6 +53,27 @@
     },
     {
       "page": "Buttons",
+      "set": "Toggle+Selection-Buttons",
+      "node": "35276:84869",
+      "published": 32,
+      "sheets": {
+        "remote-catalog": {
+          "drawn": 24,
+          "uncovered": [
+            "Type=Custom - Task, Selected=No, Split (2 tap targets)=No, Disabled=No",
+            "Type=Custom - Task, Selected=No, Split (2 tap targets)=No, Disabled=Yes",
+            "Type=Custom - Task, Selected=No, Split (2 tap targets)=Yes, Disabled=No",
+            "Type=Custom - Task, Selected=No, Split (2 tap targets)=Yes, Disabled=Yes",
+            "Type=Custom - Task, Selected=Yes, Split (2 tap targets)=No, Disabled=No",
+            "Type=Custom - Task, Selected=Yes, Split (2 tap targets)=No, Disabled=Yes",
+            "Type=Custom - Task, Selected=Yes, Split (2 tap targets)=Yes, Disabled=No",
+            "Type=Custom - Task, Selected=Yes, Split (2 tap targets)=Yes, Disabled=Yes"
+          ]
+        }
+      }
+    },
+    {
+      "page": "Buttons",
       "set": "Button-Compact",
       "node": "35276:87971",
       "published": 40,
@@ -110,6 +131,18 @@
             "Layout type=App Card, Style=Background Image, Content type=Text, Interactive=Yes",
             "Layout type=Title Card + Icon, Style=Background Image, Content type=Text, Interactive=Yes"
           ]
+        }
+      }
+    },
+    {
+      "page": "Edge-Hugging Buttons",
+      "set": "Edge-Button",
+      "node": "36601:6586",
+      "published": 64,
+      "sheets": {
+        "remote-catalog": {
+          "drawn": 64,
+          "uncovered": []
         }
       }
     },
@@ -242,6 +275,70 @@
             "Type=Top Gap, Segments=6, Stroke Width=Medium, Progress=Zero, Dot value=No, Disabled=No",
             "Type=Top Gap, Segments=6, Stroke Width=Medium, Progress=Zero, Dot value=No, Disabled=Yes"
           ]
+        }
+      }
+    },
+    {
+      "page": "Progress Indicators",
+      "set": "Progress-Indicator-Linear",
+      "node": "45011:259051",
+      "published": 16,
+      "sheets": {
+        "remote-catalog": {
+          "drawn": 8,
+          "uncovered": [
+            "Progress=20%, Context=In List, Size=Large",
+            "Progress=20%, Context=In List, Size=Small",
+            "Progress=50%, Context=In List, Size=Large",
+            "Progress=50%, Context=In List, Size=Small",
+            "Progress=Complete, Context=In List, Size=Large",
+            "Progress=Complete, Context=In List, Size=Small",
+            "Progress=Min, Context=In List, Size=Large",
+            "Progress=Min, Context=In List, Size=Small"
+          ]
+        }
+      }
+    },
+    {
+      "page": "Sliders",
+      "set": "Slider",
+      "node": "34828:79081",
+      "published": 54,
+      "sheets": {
+        "remote-catalog": {
+          "drawn": 36,
+          "uncovered": [
+            "Increments=Five, Level=Full, Changed=Yes, Disabled=No",
+            "Increments=Five, Level=Low, Changed=Yes, Disabled=No",
+            "Increments=Five, Level=Mid, Changed=Yes, Disabled=No",
+            "Increments=Four, Level=Full, Changed=Yes, Disabled=No",
+            "Increments=Four, Level=Low, Changed=Yes, Disabled=No",
+            "Increments=Four, Level=Mid, Changed=Yes, Disabled=No",
+            "Increments=Percentage, Level=Full, Changed=Yes, Disabled=No",
+            "Increments=Percentage, Level=Low, Changed=Yes, Disabled=No",
+            "Increments=Percentage, Level=Mid, Changed=Yes, Disabled=No",
+            "Increments=Seven, Level=Full, Changed=Yes, Disabled=No",
+            "Increments=Seven, Level=Low, Changed=Yes, Disabled=No",
+            "Increments=Seven, Level=Mid, Changed=Yes, Disabled=No",
+            "Increments=Six, Level=Full, Changed=Yes, Disabled=No",
+            "Increments=Six, Level=Low, Changed=Yes, Disabled=No",
+            "Increments=Six, Level=Mid, Changed=Yes, Disabled=No",
+            "Increments=Three, Level=Full, Changed=Yes, Disabled=No",
+            "Increments=Three, Level=Low, Changed=Yes, Disabled=No",
+            "Increments=Three, Level=Mid, Changed=Yes, Disabled=No"
+          ]
+        }
+      }
+    },
+    {
+      "page": "Steppers",
+      "set": "Stepper",
+      "node": "44993:61162",
+      "published": 8,
+      "sheets": {
+        "remote-catalog": {
+          "drawn": 8,
+          "uncovered": []
         }
       }
     },
